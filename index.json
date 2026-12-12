@@ -1,0 +1,173 @@
+{
+ "index": "ocrs-1-public-control-index",
+ "generated_from": "s4-snapshot-seq1",
+ "sealed_at_utc": "2026-12-12T01:49:12.883432Z",
+ "merkle_root_sha256": "7d3bd29018889c974a889db85f8e9228ae6237ae49c245afd775c95c76b3ea3f",
+ "snapshot_file_sha256": "efb2c92c1f939295b87ccfd990ba99090895511a12996690ab1352a0f650fd24",
+ "signer_kid_active": "sandbox-dev-383357a2699e",
+ "key_status": "SANDBOX_DEV operational key; production key at pilot onboarding key ceremony",
+ "verified_safes": [
+  {
+   "label": "GnosisDAO Safe",
+   "address": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+   "chain_id": 1,
+   "decision": "EXPOSURE",
+   "block_number": 26610951,
+   "kid": "sandbox-dev-383357a2699e",
+   "signature_verified_offline": true
+  },
+  {
+   "label": "Balancer Managed Treasury / Foundation Treasury Safe (5-of-7)",
+   "address": "0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89",
+   "chain_id": 1,
+   "decision": "EXPOSURE",
+   "block_number": 26610953,
+   "kid": "sandbox-dev-383357a2699e",
+   "signature_verified_offline": true
+  }
+ ],
+ "verified_coins": [
+  {
+   "address": "0x0000000000085d4780b73119b644ae5ecd22b376",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 8,
+   "checked_at": "2026-12-12T01:43:18+00:00"
+  },
+  {
+   "address": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 4,
+   "checked_at": "2026-12-12T01:43:29+00:00"
+  },
+  {
+   "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 6,
+   "checked_at": "2026-12-12T01:43:39+00:00"
+  },
+  {
+   "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 2,
+   "checked_at": "2026-12-12T01:43:51+00:00"
+  },
+  {
+   "address": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+   "chain_id": 1,
+   "paused": false,
+   "privileged_function_count": 23,
+   "checked_at": "2026-12-12T01:44:01+00:00"
+  },
+  {
+   "address": "0x853d955acef822db058eb8505911ed77f175b99e",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 7,
+   "checked_at": "2026-12-12T01:44:15+00:00"
+  },
+  {
+   "address": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 7,
+   "checked_at": "2026-12-12T01:44:26+00:00"
+  },
+  {
+   "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   "chain_id": 1,
+   "paused": false,
+   "privileged_function_count": 14,
+   "checked_at": "2026-12-12T01:44:38+00:00"
+  },
+  {
+   "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+   "chain_id": 1,
+   "paused": false,
+   "privileged_function_count": 10,
+   "checked_at": "2026-12-12T01:44:51+00:00"
+  },
+  {
+   "address": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+   "chain_id": 1,
+   "paused": null,
+   "privileged_function_count": 2,
+   "checked_at": "2026-12-12T01:45:01+00:00"
+  },
+  {
+   "address": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+   "chain_id": 8453,
+   "paused": false,
+   "privileged_function_count": 14,
+   "checked_at": "2026-12-12T01:45:41+00:00"
+  },
+  {
+   "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+   "chain_id": 8453,
+   "paused": false,
+   "privileged_function_count": 14,
+   "checked_at": "2026-12-12T01:45:54+00:00"
+  },
+  {
+   "address": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+   "chain_id": 8453,
+   "paused": null,
+   "privileged_function_count": 3,
+   "checked_at": "2026-12-12T01:46:06+00:00"
+  }
+ ],
+ "timeout_certs": [
+  {
+   "target_id": "coin:10:0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 10')"
+  },
+  {
+   "target_id": "coin:56:0x55d398326f99059ff775485246999027b3197955",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 56')"
+  },
+  {
+   "target_id": "coin:56:0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 56')"
+  },
+  {
+   "target_id": "coin:56:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 56')"
+  },
+  {
+   "target_id": "coin:137:0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 137')"
+  },
+  {
+   "target_id": "coin:137:0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 137')"
+  },
+  {
+   "target_id": "coin:137:0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 137')"
+  },
+  {
+   "target_id": "coin:42161:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 42161')"
+  },
+  {
+   "target_id": "coin:43114:0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+   "error_class": "ValueError('no public RPC endpoints configured for chain 43114')"
+  },
+  {
+   "target_id": "safe:1:0x10a19e7ee7d7f8a52822f6817de8ea18204f2e4f",
+   "error_class": "TimeoutError('The read operation timed out')"
+  },
+  {
+   "target_id": "safe:1:0x245cc372c84b3645bf0ffe6538620b04a217988b",
+   "error_class": "<HTTPError 429: 'Too Many Requests'>"
+  },
+  {
+   "target_id": "safe:1:0x3b59c6d0034490093460787566dc5d6ce17f2f9c",
+   "error_class": "<HTTPError 429: 'Too Many Requests'>"
+  }
+ ],
+ "non_cpa_boundary": "Great Node provides deterministic cryptographic state-verification software and evidence; it is not an AICPA/PCAOB attest engagement and expresses no audit opinion."
+}
