@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "transparency/seq1-root.txt"
+      - "transparency/seq2-root.txt"
 permissions:
   contents: write
 jobs:
@@ -16,15 +17,17 @@ jobs:
           python-version: "3.12"
       - name: Install OpenTimestamps client
         run: pip install opentimestamps-client
-      - name: Stamp the seq=1 Merkle root digest
+      - name: Stamp the Merkle root digests
         run: |
-          if [ -f transparency/seq1-root.txt.ots ]; then echo "already stamped"; exit 0; fi
-          ots stamp transparency/seq1-root.txt
+          for f in transparency/seq1-root.txt transparency/seq2-root.txt; do
+            if [ -f "$f.ots" ]; then echo "$f already stamped"; continue; fi
+            if [ -f "$f" ]; then ots stamp "$f"; fi
+          done
           ls -la transparency/
-      - name: Commit the .ots proof (append-only)
+      - name: Commit the .ots proofs (append-only)
         run: |
           git config user.name "Great Node"
           git config user.email "bastionascent@users.noreply.github.com"
-          git add transparency/seq1-root.txt.ots
-          git diff --cached --quiet || git commit -m "Add OpenTimestamps proof for seq=1 Merkle root"
+          git add transparency/seq1-root.txt.ots transparency/seq2-root.txt.ots 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Add OpenTimestamps proofs for Merkle roots"
           git push
