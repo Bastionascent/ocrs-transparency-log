@@ -1,0 +1,1205 @@
+{
+ "format": "ocrs-1-conformance-vectors/0.1",
+ "shape": "onchain-control-mpt-v1",
+ "note": "Staged vector set for cross-implementation runs (see PR x402-foundation/x402#4695). Two-axis outcomes: receipt_status evaluates the receipt as an artifact; class is the subject verdict and may only be read when receipt_status is VALID. UNRESOLVABLE records a check that could not be completed; no receipt exists for it.",
+ "keys": "https://verify.greatnode.org/.well-known/ocrs-keys.json",
+ "vectors": [
+  {
+   "id": "valid-pass-legacy-eoa",
+   "case": "valid receipt, retired key, subject passes",
+   "input": {
+    "receipt": {
+     "envelope_version": "great-node-signed-receipt-v1",
+     "issuer": "Great Node",
+     "key_role": "SANDBOX_DEV",
+     "alg": "Ed25519",
+     "kid": "sandbox-dev-f023eb6a16f6",
+     "pubkey_hex": "cc799f30286bd3a30ee3cbc5ad8365bd8d61444046980198a9ce34696a3962b1",
+     "signature_hex": "94dff9fa04af3b0bfdb28df134f7066e1a6755d6e534d1f5bae1ee2b178c4134c0ec5e604faa3094762a280cc75906a61bf4c999b3e885c443a8f48b99262300",
+     "signed_message_canonical_sha256": "6f245abfd7ca4303faea58b78a2117e6d4da704f481409dcfdff5510972f001b",
+     "decision": "PASS",
+     "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+     "chain": {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "label": null,
+      "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+      "block_number": 26610921,
+      "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+     },
+     "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+     "receipt_ref": {
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signing_payload": {
+      "issuer": "Great Node",
+      "key_role": "SANDBOX_DEV",
+      "receipt_ref": {
+       "receipt_id": "receipt-dfe26d1c94b8fe00",
+       "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+       "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+      },
+      "decision": "PASS",
+      "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "chain": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "block_number": 26610921,
+       "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+      },
+      "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "merkle_leaf_hash": null,
+      "agent_identity": null,
+      "control_state": null
+     },
+     "receipt": {
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "receipt_kind": "diagnostic_exposure",
+      "fee_usdc": 0.0,
+      "verdict": "PASS",
+      "verdict_tag": "vni:x-treaty:pass",
+      "reasons": [],
+      "generated_at_utc": "2026-12-12T01:41:11.232836Z",
+      "generator": "great-node verify plane v0.1.1 (staging, read-only)",
+      "subject": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189"
+      },
+      "block": {
+       "number": 26610921,
+       "hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033",
+       "state_root": "0xf0c085b08a8f3ce0b72072d784615aec2e958fec896573cb51a97136b2e50a94",
+       "timestamp": 1797039647,
+       "timestamp_iso": "2026-12-12T01:40:47Z"
+      },
+      "quorum": {
+       "method": "eth_getBlockByNumber",
+       "agreeing_rpcs": [
+        "https://eth.drpc.org",
+        "https://ethereum-rpc.publicnode.com",
+        "https://1rpc.io/eth"
+       ],
+       "k": 3,
+       "n": 3
+      },
+      "usdc_coin_state": {
+       "token_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+       "paused": false,
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "zeppelin_os_impl": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+       "zeppelin_os_admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+       "eip1967_impl": "0x0000000000000000000000000000000000000000",
+       "eip1967_blind_spot_confirmed": true,
+       "mpt_account_proof_verified": true,
+       "mpt_storage_proofs_verified": true
+      },
+      "safe_audit": {
+       "subject_kind": "EOA",
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "safe_code_class": "EOA_CLEAN",
+       "safe_code_bytes": 0,
+       "safe_code_hash": null,
+       "account_proof_verified": true,
+       "threshold": null,
+       "owner_count": 1,
+       "guard_address": null,
+       "guard_present": null,
+       "owners": [
+        {
+         "address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_owners": [],
+       "modules": [],
+       "delegated_modules": [],
+       "findings": [],
+       "eip7702_tier": null
+      },
+      "ofac": {
+       "source": "treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+       "feed_sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+       "feed_date_of_issue": "2026-12-08",
+       "feed_address_count": 127,
+       "lazarus_ronin_in_feed": true,
+       "screened_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "hits": []
+      },
+      "pre_signing_guard": {
+       "checked": true,
+       "delegated_owner_found": false,
+       "delegated_module_found": false,
+       "sanctioned_owner_found": false,
+       "sanctioned_module_found": false,
+       "would_refuse": false,
+       "refusal_reason": null
+      },
+      "sec_17a3": {
+       "transaction_hash_or_comparable_id": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954",
+       "wallet_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "smart_contract_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+       ],
+       "block_creation_timestamp": 1797039647,
+       "digital_token_identifier": "CK9PW1MFH",
+       "crypto_asset_pair_and_amounts": {
+        "pair": "USDC/USD",
+        "safe_usdc_balance_raw": 0,
+        "safe_usdc_balance_usd": 0.0
+       }
+      },
+      "findings": [],
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "sha256": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signed_at_utc": "2026-12-12T01:41:11.234025Z",
+     "cached": false
+    }
+   },
+   "expected": {
+    "receipt_status": "VALID",
+    "class": "PASS"
+   }
+  },
+  {
+   "id": "valid-exposure-gnosisdao-live",
+   "case": "valid receipt minted live from the production verifier (Dec 12, 2026), subject carries exposure findings",
+   "input": {
+    "receipt": {
+     "envelope_version": "great-node-signed-receipt-v1",
+     "issuer": "Great Node",
+     "key_role": "SANDBOX_DEV",
+     "alg": "Ed25519",
+     "kid": "sandbox-dev-383357a2699e",
+     "pubkey_hex": "b1e9439c5cb3ff495470b4efd8cd6d8cea50b61190af82760ad9ebdb98136043",
+     "signature_hex": "f4f6b3df9a2cd499d9e3f109ef3290054b6e8cb5fad6dba858a695af0bb42a038da04eb8fd502898e96bdc606f91ce1c0650ef8c08e7ebdc2468d00d3be6280a",
+     "signed_message_canonical_sha256": "39da15d7a569256df008f8b3f973f1df652c7a2ac4111f0001541e048d9e2fd0",
+     "decision": "EXPOSURE",
+     "payload_sha256": "a8221f4664bf1d386e1313ffd2c4ee53aecae9e1fa9be95be1fda983e114faaa",
+     "chain": {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "label": "GnosisDAO Safe",
+      "safe_address": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+      "block_number": 26614329,
+      "block_hash": "0xe46cfa3f9d1096796a2b9b9d20626e56b57e35da2203287b951f3523fead6d7e"
+     },
+     "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+     "receipt_ref": {
+      "receipt_id": "receipt-46cf2eac52e105a2",
+      "receipt_sha256_file": "a8221f4664bf1d386e1313ffd2c4ee53aecae9e1fa9be95be1fda983e114faaa",
+      "receipt_sha256_field": "46cf2eac52e105a23f24c0d17a8b6b90af84bd63b67b2523b325a270b1d78fb1"
+     },
+     "signing_payload": {
+      "issuer": "Great Node",
+      "key_role": "SANDBOX_DEV",
+      "receipt_ref": {
+       "receipt_id": "receipt-46cf2eac52e105a2",
+       "receipt_sha256_file": "a8221f4664bf1d386e1313ffd2c4ee53aecae9e1fa9be95be1fda983e114faaa",
+       "receipt_sha256_field": "46cf2eac52e105a23f24c0d17a8b6b90af84bd63b67b2523b325a270b1d78fb1"
+      },
+      "decision": "EXPOSURE",
+      "payload_sha256": "a8221f4664bf1d386e1313ffd2c4ee53aecae9e1fa9be95be1fda983e114faaa",
+      "chain": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": "GnosisDAO Safe",
+       "safe_address": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+       "block_number": 26614329,
+       "block_hash": "0xe46cfa3f9d1096796a2b9b9d20626e56b57e35da2203287b951f3523fead6d7e"
+      },
+      "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "merkle_leaf_hash": null,
+      "agent_identity": null,
+      "control_state": null
+     },
+     "receipt": {
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "receipt_kind": "diagnostic_exposure",
+      "fee_usdc": 0.0,
+      "finality": "latest",
+      "stapled_proofs": [],
+      "non_collusion_root": null,
+      "verdict": "EXPOSURE",
+      "verdict_tag": "vni:x-treaty:exposure:no-guard",
+      "reasons": [
+       "EXPOSURE_NO_ONCHAIN_TRANSACTION_GUARD",
+       "NOTE_ENABLED_MODULES_PRESENT:1"
+      ],
+      "generated_at_utc": "2026-12-12T13:03:39.312642Z",
+      "generator": "great-node verify plane v0.1.1 (staging, read-only)",
+      "subject": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": "GnosisDAO Safe",
+       "safe_address": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe"
+      },
+      "block": {
+       "number": 26614329,
+       "hash": "0xe46cfa3f9d1096796a2b9b9d20626e56b57e35da2203287b951f3523fead6d7e",
+       "state_root": "0x529c7a29bede17ed83e90886fa4ea5152d260b135e7a275e2a8629db36ddf9b8",
+       "timestamp": 1797080603,
+       "timestamp_iso": "2026-12-12T13:03:23Z"
+      },
+      "quorum": {
+       "method": "eth_getBlockByNumber",
+       "agreeing_rpcs": [
+        "https://ethereum-rpc.publicnode.com",
+        "https://eth.meowrpc.com"
+       ],
+       "k": 2,
+       "n": 4
+      },
+      "usdc_coin_state": {
+       "token_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+       "paused": false,
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "zeppelin_os_impl": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+       "zeppelin_os_admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+       "eip1967_impl": "0x0000000000000000000000000000000000000000",
+       "eip1967_blind_spot_confirmed": true,
+       "mpt_account_proof_verified": true,
+       "mpt_storage_proofs_verified": true
+      },
+      "safe_audit": {
+       "subject_kind": "SAFE",
+       "safe_address": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+       "safe_code_class": "SMART_CONTRACT",
+       "safe_code_bytes": 170,
+       "safe_code_hash": "e49f633c212ea826b96623b9d3ab4600cc50c607a26547a07522dfbe80b28774",
+       "account_proof_verified": true,
+       "account_proof_detail": "leaf value",
+       "guard_slot_proof_verified": true,
+       "threshold": 3,
+       "owner_count": 5,
+       "guard_address": "0x0000000000000000000000000000000000000000",
+       "guard_present": false,
+       "owners": [
+        {
+         "address": "0xe4df0cdc9ef7e388ea906226010bbd1b9a6ffed9",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        },
+        {
+         "address": "0xa1cf7f847ecd82459ce05a218eaa38a9d92e7b6b",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        },
+        {
+         "address": "0xd68f1a882f3f9ffddabd4d30c4f8dfca1f9e51ba",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        },
+        {
+         "address": "0xfcf00b0fedbc8f2f35a3b8d4b858d5805f2bb05d",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        },
+        {
+         "address": "0x8fd960f1b9d68bad2b97bd232fb75cc1f186b064",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_owners": [],
+       "modules": [
+        {
+         "address": "0x0d70332ceb7f3c94b061cda48327891e3449a9e1",
+         "class": "SMART_CONTRACT",
+         "code_bytes": 45,
+         "code_hash": "bd404a8f42717ed189641379d6118a4ffe0d47729d9acc09a60dd20c76bfdf79",
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_modules": [],
+       "modules_next": "0x0000000000000000000000000000000000000001",
+       "findings": [
+        "EXPOSURE_NO_ONCHAIN_TRANSACTION_GUARD",
+        "NOTE_ENABLED_MODULES_PRESENT:1"
+       ],
+       "eip7702_tiers": []
+      },
+      "ofac": {
+       "source": "treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+       "feed_sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+       "feed_date_of_issue": "2026-12-08",
+       "feed_address_count": 127,
+       "lazarus_ronin_in_feed": true,
+       "screened_addresses": [
+        "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+        "0xe4df0cdc9ef7e388ea906226010bbd1b9a6ffed9",
+        "0xa1cf7f847ecd82459ce05a218eaa38a9d92e7b6b",
+        "0xd68f1a882f3f9ffddabd4d30c4f8dfca1f9e51ba",
+        "0xfcf00b0fedbc8f2f35a3b8d4b858d5805f2bb05d",
+        "0x8fd960f1b9d68bad2b97bd232fb75cc1f186b064",
+        "0x0d70332ceb7f3c94b061cda48327891e3449a9e1"
+       ],
+       "hits": []
+      },
+      "pre_signing_guard": {
+       "checked": true,
+       "delegated_owner_found": false,
+       "delegated_module_found": false,
+       "sanctioned_owner_found": false,
+       "sanctioned_module_found": false,
+       "would_refuse": false,
+       "refusal_reason": null
+      },
+      "sec_17a3": {
+       "transaction_hash_or_comparable_id": "46cf2eac52e105a23f24c0d17a8b6b90af84bd63b67b2523b325a270b1d78fb1",
+       "wallet_addresses": [
+        "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+        "0xe4df0cdc9ef7e388ea906226010bbd1b9a6ffed9",
+        "0xa1cf7f847ecd82459ce05a218eaa38a9d92e7b6b",
+        "0xd68f1a882f3f9ffddabd4d30c4f8dfca1f9e51ba",
+        "0xfcf00b0fedbc8f2f35a3b8d4b858d5805f2bb05d",
+        "0x8fd960f1b9d68bad2b97bd232fb75cc1f186b064"
+       ],
+       "smart_contract_addresses": [
+        "0x0d70332ceb7f3c94b061cda48327891e3449a9e1",
+        "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+        "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+       ],
+       "block_creation_timestamp": 1797080603,
+       "digital_token_identifier": "CK9PW1MFH",
+       "crypto_asset_pair_and_amounts": {
+        "pair": "USDC/USD",
+        "safe_usdc_balance_raw": 0,
+        "safe_usdc_balance_usd": 0.0
+       }
+      },
+      "findings": [
+       "EXPOSURE_NO_ONCHAIN_TRANSACTION_GUARD",
+       "NOTE_ENABLED_MODULES_PRESENT:1"
+      ],
+      "receipt_id": "receipt-46cf2eac52e105a2",
+      "sha256": "46cf2eac52e105a23f24c0d17a8b6b90af84bd63b67b2523b325a270b1d78fb1"
+     },
+     "signed_at_utc": "2026-12-12T13:03:39.313597Z",
+     "cached": false
+    }
+   },
+   "expected": {
+    "receipt_status": "VALID",
+    "class": "EXPOSURE"
+   }
+  },
+  {
+   "id": "invalid-signature-flipped-byte",
+   "case": "one signature hex digit altered after signing",
+   "input": {
+    "receipt": {
+     "envelope_version": "great-node-signed-receipt-v1",
+     "issuer": "Great Node",
+     "key_role": "SANDBOX_DEV",
+     "alg": "Ed25519",
+     "kid": "sandbox-dev-f023eb6a16f6",
+     "pubkey_hex": "cc799f30286bd3a30ee3cbc5ad8365bd8d61444046980198a9ce34696a3962b1",
+     "signature_hex": "04dff9fa04af3b0bfdb28df134f7066e1a6755d6e534d1f5bae1ee2b178c4134c0ec5e604faa3094762a280cc75906a61bf4c999b3e885c443a8f48b99262300",
+     "signed_message_canonical_sha256": "6f245abfd7ca4303faea58b78a2117e6d4da704f481409dcfdff5510972f001b",
+     "decision": "PASS",
+     "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+     "chain": {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "label": null,
+      "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+      "block_number": 26610921,
+      "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+     },
+     "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+     "receipt_ref": {
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signing_payload": {
+      "issuer": "Great Node",
+      "key_role": "SANDBOX_DEV",
+      "receipt_ref": {
+       "receipt_id": "receipt-dfe26d1c94b8fe00",
+       "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+       "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+      },
+      "decision": "PASS",
+      "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "chain": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "block_number": 26610921,
+       "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+      },
+      "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "merkle_leaf_hash": null,
+      "agent_identity": null,
+      "control_state": null
+     },
+     "receipt": {
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "receipt_kind": "diagnostic_exposure",
+      "fee_usdc": 0.0,
+      "verdict": "PASS",
+      "verdict_tag": "vni:x-treaty:pass",
+      "reasons": [],
+      "generated_at_utc": "2026-12-12T01:41:11.232836Z",
+      "generator": "great-node verify plane v0.1.1 (staging, read-only)",
+      "subject": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189"
+      },
+      "block": {
+       "number": 26610921,
+       "hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033",
+       "state_root": "0xf0c085b08a8f3ce0b72072d784615aec2e958fec896573cb51a97136b2e50a94",
+       "timestamp": 1797039647,
+       "timestamp_iso": "2026-12-12T01:40:47Z"
+      },
+      "quorum": {
+       "method": "eth_getBlockByNumber",
+       "agreeing_rpcs": [
+        "https://eth.drpc.org",
+        "https://ethereum-rpc.publicnode.com",
+        "https://1rpc.io/eth"
+       ],
+       "k": 3,
+       "n": 3
+      },
+      "usdc_coin_state": {
+       "token_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+       "paused": false,
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "zeppelin_os_impl": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+       "zeppelin_os_admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+       "eip1967_impl": "0x0000000000000000000000000000000000000000",
+       "eip1967_blind_spot_confirmed": true,
+       "mpt_account_proof_verified": true,
+       "mpt_storage_proofs_verified": true
+      },
+      "safe_audit": {
+       "subject_kind": "EOA",
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "safe_code_class": "EOA_CLEAN",
+       "safe_code_bytes": 0,
+       "safe_code_hash": null,
+       "account_proof_verified": true,
+       "threshold": null,
+       "owner_count": 1,
+       "guard_address": null,
+       "guard_present": null,
+       "owners": [
+        {
+         "address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_owners": [],
+       "modules": [],
+       "delegated_modules": [],
+       "findings": [],
+       "eip7702_tier": null
+      },
+      "ofac": {
+       "source": "treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+       "feed_sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+       "feed_date_of_issue": "2026-12-08",
+       "feed_address_count": 127,
+       "lazarus_ronin_in_feed": true,
+       "screened_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "hits": []
+      },
+      "pre_signing_guard": {
+       "checked": true,
+       "delegated_owner_found": false,
+       "delegated_module_found": false,
+       "sanctioned_owner_found": false,
+       "sanctioned_module_found": false,
+       "would_refuse": false,
+       "refusal_reason": null
+      },
+      "sec_17a3": {
+       "transaction_hash_or_comparable_id": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954",
+       "wallet_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "smart_contract_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+       ],
+       "block_creation_timestamp": 1797039647,
+       "digital_token_identifier": "CK9PW1MFH",
+       "crypto_asset_pair_and_amounts": {
+        "pair": "USDC/USD",
+        "safe_usdc_balance_raw": 0,
+        "safe_usdc_balance_usd": 0.0
+       }
+      },
+      "findings": [],
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "sha256": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signed_at_utc": "2026-12-12T01:41:11.234025Z",
+     "cached": false
+    }
+   },
+   "expected": {
+    "receipt_status": "INVALID_SIGNATURE",
+    "class": null
+   }
+  },
+  {
+   "id": "invalid-key-low-order-identity",
+   "case": "pubkey replaced with the identity point encoding; must be rejected before signature verification",
+   "input": {
+    "receipt": {
+     "envelope_version": "great-node-signed-receipt-v1",
+     "issuer": "Great Node",
+     "key_role": "SANDBOX_DEV",
+     "alg": "Ed25519",
+     "kid": "sandbox-dev-f023eb6a16f6",
+     "pubkey_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+     "signature_hex": "94dff9fa04af3b0bfdb28df134f7066e1a6755d6e534d1f5bae1ee2b178c4134c0ec5e604faa3094762a280cc75906a61bf4c999b3e885c443a8f48b99262300",
+     "signed_message_canonical_sha256": "6f245abfd7ca4303faea58b78a2117e6d4da704f481409dcfdff5510972f001b",
+     "decision": "PASS",
+     "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+     "chain": {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "label": null,
+      "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+      "block_number": 26610921,
+      "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+     },
+     "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+     "receipt_ref": {
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signing_payload": {
+      "issuer": "Great Node",
+      "key_role": "SANDBOX_DEV",
+      "receipt_ref": {
+       "receipt_id": "receipt-dfe26d1c94b8fe00",
+       "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+       "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+      },
+      "decision": "PASS",
+      "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "chain": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "block_number": 26610921,
+       "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+      },
+      "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "merkle_leaf_hash": null,
+      "agent_identity": null,
+      "control_state": null
+     },
+     "receipt": {
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "receipt_kind": "diagnostic_exposure",
+      "fee_usdc": 0.0,
+      "verdict": "PASS",
+      "verdict_tag": "vni:x-treaty:pass",
+      "reasons": [],
+      "generated_at_utc": "2026-12-12T01:41:11.232836Z",
+      "generator": "great-node verify plane v0.1.1 (staging, read-only)",
+      "subject": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189"
+      },
+      "block": {
+       "number": 26610921,
+       "hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033",
+       "state_root": "0xf0c085b08a8f3ce0b72072d784615aec2e958fec896573cb51a97136b2e50a94",
+       "timestamp": 1797039647,
+       "timestamp_iso": "2026-12-12T01:40:47Z"
+      },
+      "quorum": {
+       "method": "eth_getBlockByNumber",
+       "agreeing_rpcs": [
+        "https://eth.drpc.org",
+        "https://ethereum-rpc.publicnode.com",
+        "https://1rpc.io/eth"
+       ],
+       "k": 3,
+       "n": 3
+      },
+      "usdc_coin_state": {
+       "token_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+       "paused": false,
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "zeppelin_os_impl": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+       "zeppelin_os_admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+       "eip1967_impl": "0x0000000000000000000000000000000000000000",
+       "eip1967_blind_spot_confirmed": true,
+       "mpt_account_proof_verified": true,
+       "mpt_storage_proofs_verified": true
+      },
+      "safe_audit": {
+       "subject_kind": "EOA",
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "safe_code_class": "EOA_CLEAN",
+       "safe_code_bytes": 0,
+       "safe_code_hash": null,
+       "account_proof_verified": true,
+       "threshold": null,
+       "owner_count": 1,
+       "guard_address": null,
+       "guard_present": null,
+       "owners": [
+        {
+         "address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_owners": [],
+       "modules": [],
+       "delegated_modules": [],
+       "findings": [],
+       "eip7702_tier": null
+      },
+      "ofac": {
+       "source": "treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+       "feed_sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+       "feed_date_of_issue": "2026-12-08",
+       "feed_address_count": 127,
+       "lazarus_ronin_in_feed": true,
+       "screened_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "hits": []
+      },
+      "pre_signing_guard": {
+       "checked": true,
+       "delegated_owner_found": false,
+       "delegated_module_found": false,
+       "sanctioned_owner_found": false,
+       "sanctioned_module_found": false,
+       "would_refuse": false,
+       "refusal_reason": null
+      },
+      "sec_17a3": {
+       "transaction_hash_or_comparable_id": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954",
+       "wallet_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "smart_contract_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+       ],
+       "block_creation_timestamp": 1797039647,
+       "digital_token_identifier": "CK9PW1MFH",
+       "crypto_asset_pair_and_amounts": {
+        "pair": "USDC/USD",
+        "safe_usdc_balance_raw": 0,
+        "safe_usdc_balance_usd": 0.0
+       }
+      },
+      "findings": [],
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "sha256": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signed_at_utc": "2026-12-12T01:41:11.234025Z",
+     "cached": false
+    }
+   },
+   "expected": {
+    "receipt_status": "INVALID_KEY",
+    "class": null
+   }
+  },
+  {
+   "id": "tampered-payload-decision",
+   "case": "payload decision altered after signing; payload hash no longer matches",
+   "input": {
+    "receipt": {
+     "envelope_version": "great-node-signed-receipt-v1",
+     "issuer": "Great Node",
+     "key_role": "SANDBOX_DEV",
+     "alg": "Ed25519",
+     "kid": "sandbox-dev-f023eb6a16f6",
+     "pubkey_hex": "cc799f30286bd3a30ee3cbc5ad8365bd8d61444046980198a9ce34696a3962b1",
+     "signature_hex": "94dff9fa04af3b0bfdb28df134f7066e1a6755d6e534d1f5bae1ee2b178c4134c0ec5e604faa3094762a280cc75906a61bf4c999b3e885c443a8f48b99262300",
+     "signed_message_canonical_sha256": "6f245abfd7ca4303faea58b78a2117e6d4da704f481409dcfdff5510972f001b",
+     "decision": "PASS",
+     "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+     "chain": {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "label": null,
+      "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+      "block_number": 26610921,
+      "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+     },
+     "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+     "receipt_ref": {
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signing_payload": {
+      "issuer": "Great Node",
+      "key_role": "SANDBOX_DEV",
+      "receipt_ref": {
+       "receipt_id": "receipt-dfe26d1c94b8fe00",
+       "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+       "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+      },
+      "decision": "PASS",
+      "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "chain": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "block_number": 26610921,
+       "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+      },
+      "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "merkle_leaf_hash": null,
+      "agent_identity": null,
+      "control_state": null
+     },
+     "receipt": {
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "receipt_kind": "diagnostic_exposure",
+      "fee_usdc": 0.0,
+      "verdict": "PASS",
+      "verdict_tag": "vni:x-treaty:pass",
+      "reasons": [],
+      "generated_at_utc": "2026-12-12T01:41:11.232836Z",
+      "generator": "great-node verify plane v0.1.1 (staging, read-only)",
+      "subject": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189"
+      },
+      "block": {
+       "number": 26610921,
+       "hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033",
+       "state_root": "0xf0c085b08a8f3ce0b72072d784615aec2e958fec896573cb51a97136b2e50a94",
+       "timestamp": 1797039647,
+       "timestamp_iso": "2026-12-12T01:40:47Z"
+      },
+      "quorum": {
+       "method": "eth_getBlockByNumber",
+       "agreeing_rpcs": [
+        "https://eth.drpc.org",
+        "https://ethereum-rpc.publicnode.com",
+        "https://1rpc.io/eth"
+       ],
+       "k": 3,
+       "n": 3
+      },
+      "usdc_coin_state": {
+       "token_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+       "paused": false,
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "zeppelin_os_impl": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+       "zeppelin_os_admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+       "eip1967_impl": "0x0000000000000000000000000000000000000000",
+       "eip1967_blind_spot_confirmed": true,
+       "mpt_account_proof_verified": true,
+       "mpt_storage_proofs_verified": true
+      },
+      "safe_audit": {
+       "subject_kind": "EOA",
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "safe_code_class": "EOA_CLEAN",
+       "safe_code_bytes": 0,
+       "safe_code_hash": null,
+       "account_proof_verified": true,
+       "threshold": null,
+       "owner_count": 1,
+       "guard_address": null,
+       "guard_present": null,
+       "owners": [
+        {
+         "address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_owners": [],
+       "modules": [],
+       "delegated_modules": [],
+       "findings": [],
+       "eip7702_tier": null
+      },
+      "ofac": {
+       "source": "treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+       "feed_sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+       "feed_date_of_issue": "2026-12-08",
+       "feed_address_count": 127,
+       "lazarus_ronin_in_feed": true,
+       "screened_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "hits": []
+      },
+      "pre_signing_guard": {
+       "checked": true,
+       "delegated_owner_found": false,
+       "delegated_module_found": false,
+       "sanctioned_owner_found": false,
+       "sanctioned_module_found": false,
+       "would_refuse": false,
+       "refusal_reason": null
+      },
+      "sec_17a3": {
+       "transaction_hash_or_comparable_id": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954",
+       "wallet_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "smart_contract_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+       ],
+       "block_creation_timestamp": 1797039647,
+       "digital_token_identifier": "CK9PW1MFH",
+       "crypto_asset_pair_and_amounts": {
+        "pair": "USDC/USD",
+        "safe_usdc_balance_raw": 0,
+        "safe_usdc_balance_usd": 0.0
+       }
+      },
+      "findings": [],
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "sha256": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954",
+      "decision": "EXPOSURE"
+     },
+     "signed_at_utc": "2026-12-12T01:41:11.234025Z",
+     "cached": false
+    }
+   },
+   "expected": {
+    "receipt_status": "INVALID_PAYLOAD_HASH",
+    "class": null
+   }
+  },
+  {
+   "id": "unresolvable-timeout-cert",
+   "case": "check could not be completed at sweep time; recorded as a timeout certificate, not a verdict",
+   "input": {
+    "timeout_cert": {
+     "at_utc": "2026-12-12T01:45:41.936169Z",
+     "cert_type": "TIMEOUT_CERT",
+     "error": "ValueError('no public RPC endpoints configured for chain 10')",
+     "kind": "coin",
+     "seq": 1,
+     "target_id": "coin:10:0x0b2c639c533813f4aa9d7837caf62653d097ff85"
+    }
+   },
+   "expected": {
+    "receipt_status": "NOT_CHECKED",
+    "class": "UNRESOLVABLE"
+   }
+  },
+  {
+   "id": "invalid-signature-low-order-r",
+   "case": "signature R component is the identity point encoding (01 followed by 31 zero bytes); a conforming verifier rejects small-order R before accepting any verdict",
+   "input": {
+    "receipt": {
+     "envelope_version": "great-node-signed-receipt-v1",
+     "issuer": "Great Node",
+     "key_role": "SANDBOX_DEV",
+     "alg": "Ed25519",
+     "kid": "sandbox-dev-f023eb6a16f6",
+     "pubkey_hex": "cc799f30286bd3a30ee3cbc5ad8365bd8d61444046980198a9ce34696a3962b1",
+     "signature_hex": "0100000000000000000000000000000000000000000000000000000000000000c0ec5e604faa3094762a280cc75906a61bf4c999b3e885c443a8f48b99262300",
+     "signed_message_canonical_sha256": "6f245abfd7ca4303faea58b78a2117e6d4da704f481409dcfdff5510972f001b",
+     "decision": "PASS",
+     "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+     "chain": {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "label": null,
+      "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+      "block_number": 26610921,
+      "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+     },
+     "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+     "receipt_ref": {
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signing_payload": {
+      "issuer": "Great Node",
+      "key_role": "SANDBOX_DEV",
+      "receipt_ref": {
+       "receipt_id": "receipt-dfe26d1c94b8fe00",
+       "receipt_sha256_file": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+       "receipt_sha256_field": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+      },
+      "decision": "PASS",
+      "payload_sha256": "7228b146a352537ea900f91e429626c12380ff8d775f216ffb600c80cfef957b",
+      "chain": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "block_number": 26610921,
+       "block_hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033"
+      },
+      "policyHash": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "merkle_leaf_hash": null,
+      "agent_identity": null,
+      "control_state": null
+     },
+     "receipt": {
+      "schema_version": "treaty-receipt-v1",
+      "schema_sha256": "01477e3b78f88a1e1994f9fbeff6b30cca2d2fc25fb38f75c4215c86b61f7f59",
+      "receipt_kind": "diagnostic_exposure",
+      "fee_usdc": 0.0,
+      "verdict": "PASS",
+      "verdict_tag": "vni:x-treaty:pass",
+      "reasons": [],
+      "generated_at_utc": "2026-12-12T01:41:11.232836Z",
+      "generator": "great-node verify plane v0.1.1 (staging, read-only)",
+      "subject": {
+       "chain": "ethereum",
+       "chain_id": 1,
+       "label": null,
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189"
+      },
+      "block": {
+       "number": 26610921,
+       "hash": "0xc814bbfacfa463f460c361ab587941ab333d47b24a6371058be62ce858d53033",
+       "state_root": "0xf0c085b08a8f3ce0b72072d784615aec2e958fec896573cb51a97136b2e50a94",
+       "timestamp": 1797039647,
+       "timestamp_iso": "2026-12-12T01:40:47Z"
+      },
+      "quorum": {
+       "method": "eth_getBlockByNumber",
+       "agreeing_rpcs": [
+        "https://eth.drpc.org",
+        "https://ethereum-rpc.publicnode.com",
+        "https://1rpc.io/eth"
+       ],
+       "k": 3,
+       "n": 3
+      },
+      "usdc_coin_state": {
+       "token_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+       "paused": false,
+       "rescuer": "0x0000000000000000000000000000000000000000",
+       "zeppelin_os_impl": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+       "zeppelin_os_admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+       "eip1967_impl": "0x0000000000000000000000000000000000000000",
+       "eip1967_blind_spot_confirmed": true,
+       "mpt_account_proof_verified": true,
+       "mpt_storage_proofs_verified": true
+      },
+      "safe_audit": {
+       "subject_kind": "EOA",
+       "safe_address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+       "safe_code_class": "EOA_CLEAN",
+       "safe_code_bytes": 0,
+       "safe_code_hash": null,
+       "account_proof_verified": true,
+       "threshold": null,
+       "owner_count": 1,
+       "guard_address": null,
+       "guard_present": null,
+       "owners": [
+        {
+         "address": "0x38ad8d4d9090f500466b78764e651e6427155189",
+         "class": "EOA_CLEAN",
+         "code_bytes": 0,
+         "code_hash": null,
+         "eip7702_delegate": null,
+         "eip7702_tier": null,
+         "ofac_sanctioned": false
+        }
+       ],
+       "delegated_owners": [],
+       "modules": [],
+       "delegated_modules": [],
+       "findings": [],
+       "eip7702_tier": null
+      },
+      "ofac": {
+       "source": "treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+       "feed_sha256": "dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321",
+       "feed_date_of_issue": "2026-12-08",
+       "feed_address_count": 127,
+       "lazarus_ronin_in_feed": true,
+       "screened_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "hits": []
+      },
+      "pre_signing_guard": {
+       "checked": true,
+       "delegated_owner_found": false,
+       "delegated_module_found": false,
+       "sanctioned_owner_found": false,
+       "sanctioned_module_found": false,
+       "would_refuse": false,
+       "refusal_reason": null
+      },
+      "sec_17a3": {
+       "transaction_hash_or_comparable_id": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954",
+       "wallet_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x38ad8d4d9090f500466b78764e651e6427155189"
+       ],
+       "smart_contract_addresses": [
+        "0x38ad8d4d9090f500466b78764e651e6427155189",
+        "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+        "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+       ],
+       "block_creation_timestamp": 1797039647,
+       "digital_token_identifier": "CK9PW1MFH",
+       "crypto_asset_pair_and_amounts": {
+        "pair": "USDC/USD",
+        "safe_usdc_balance_raw": 0,
+        "safe_usdc_balance_usd": 0.0
+       }
+      },
+      "findings": [],
+      "receipt_id": "receipt-dfe26d1c94b8fe00",
+      "sha256": "dfe26d1c94b8fe005fc7d5ae8439709a9a6aca5e78c4c3600cb5872fbedc5954"
+     },
+     "signed_at_utc": "2026-12-12T01:41:11.234025Z",
+     "cached": false
+    }
+   },
+   "expected": {
+    "receipt_status": "INVALID_SIGNATURE",
+    "class": null
+   }
+  },
+  {
+   "id": "unresolvable-missing-block",
+   "case": "pinned block cannot be fetched from any configured endpoint at check time; no receipt is issued",
+   "input": {
+    "check_request": {
+     "shape": "onchain-control-mpt-v1",
+     "chain_id": 1,
+     "subject": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+     "pinned_block": "finalized",
+     "failure": "block_unfetchable_all_endpoints"
+    }
+   },
+   "expected": {
+    "receipt_status": "NOT_CHECKED",
+    "class": "UNRESOLVABLE"
+   }
+  },
+  {
+   "id": "unresolvable-truncated-proof",
+   "case": "MPT account/storage proof returned truncated and does not decode against the pinned state root; no receipt is issued",
+   "input": {
+    "check_request": {
+     "shape": "onchain-control-mpt-v1",
+     "chain_id": 1,
+     "subject": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+     "pinned_block": "finalized",
+     "failure": "mpt_proof_truncated"
+    }
+   },
+   "expected": {
+    "receipt_status": "NOT_CHECKED",
+    "class": "UNRESOLVABLE"
+   }
+  }
+ ]
+}

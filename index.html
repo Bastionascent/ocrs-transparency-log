@@ -19,6 +19,13 @@ Every verdict below is a deterministic function of chain state at the stated blo
 The production signing key is provisioned at pilot onboarding (key ceremony). Public keys: <a href="/.well-known/greatnode-keys.json">/.well-known/greatnode-keys.json</a> ·
 Verify a wallet: <a href="/verify">/verify</a> · Spec and offline verifier: <a href="/ocrs-1/README.md">OCRS-1 (Apache-2.0)</a></div>
 
+<div class="box"><strong>Coordinate lock.</strong><br>
+Custody: <code>t_custody = 0</code> — the verifier never holds, moves, or routes funds; it reads public chain state and signs what it read.<br>
+Evidence split: every record separates <code>proved_in_evm</code> (facts proven inside the EVM at the pinned block: account and storage proofs against the block state root) from <code>external_assumptions</code> (inputs taken from outside the EVM, e.g. sanctions-list feeds, each recorded with its source hash).<br>
+Evidence shape: <code>onchain-control-mpt-v1</code>, proposed to the x402 Bazaar discovery spec in
+<a href="https://github.com/x402-foundation/x402/pull/4695">x402-foundation/x402 PR #4695</a>.<br>
+Sequence 1 OpenTimestamps proof: <code>transparency/seq1-root.txt.ots</code>, SHA-256 <code>f46a07f47cd5cf3f8b852334be1eb3f2cbd22d25b322128ab1d654a7afd950fc</code> (Bitcoin calendar attestations; block confirmation pending).</div>
+
 <h2>Verified Safe receipts — S4 sequence 1</h2>
 <table><tr><th>Safe</th><th>Address</th><th>Verdict</th><th>Block</th><th>Signer kid</th></tr><tr><td>GnosisDAO Safe</td><td><code>0x0da0c3…5afe</code></td><td>EXPOSURE</td><td>26610951</td><td><code>sandbox-…699e</code></td></tr><tr><td>Balancer Managed Treasury / Foundation Treasury Safe (5-of-7)</td><td><code>0x0EFcCB…fc89</code></td><td>EXPOSURE</td><td>26610953</td><td><code>sandbox-…699e</code></td></tr></table>
 
@@ -41,7 +48,7 @@ Bitcoin timestamp: OpenTimestamps proof is published in the public transparency 
 <table><tr><th>Contract</th><th>Chain</th><th>Reason</th></tr><tr><td><code>0x0b2c63…ff85</code></td><td>chain 10</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0x55d398…7955</code></td><td>chain 56</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0x8ac76a…580d</code></td><td>chain 56</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0xc5f0f7…6409</code></td><td>chain 56</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0x2791bc…4174</code></td><td>chain 137</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0x3c499c…3359</code></td><td>chain 137</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0xc2132d…8e8f</code></td><td>chain 137</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0xaf88d0…5831</code></td><td>chain 42161</td><td>no public RPC configured for this chain in the checker</td></tr><tr><td><code>0xb97ef9…8a6e</code></td><td>chain 43114</td><td>no public RPC configured for this chain in the checker</td></tr></table>
 <h3>Safe attempts recorded as TIMEOUT_CERT (sequence 1)</h3>
 <table><tr><th>Safe</th><th>Record</th></tr><tr><td><code>0x10a19e…2e4f</code></td><td>verification attempt timed out / rate-limited at seal time; recorded as TIMEOUT_CERT</td></tr><tr><td><code>0x245cc3…988b</code></td><td>verification attempt timed out / rate-limited at seal time; recorded as TIMEOUT_CERT</td></tr><tr><td><code>0x3b59c6…2f9c</code></td><td>verification attempt timed out / rate-limited at seal time; recorded as TIMEOUT_CERT</td></tr></table>
-<p class="small">S4 sweep status at page build: 15 of 55 Safe targets completed; 40 pending in the running sequence 2 sweep.
+<p class="small">S4 sweep status at page build: 20 of 55 Safe targets completed; 35 pending in the running sequence 2 sweep.
 This page is rebuilt when sequence 2 seals.</p>
 
 <hr>

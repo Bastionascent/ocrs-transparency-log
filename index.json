@@ -1750,5 +1750,9 @@
    "error_class": "<HTTPError 429: 'Too Many Requests'>"
   }
  ],
- "non_cpa_boundary": "Great Node provides deterministic cryptographic state-verification software and evidence; it is not an AICPA/PCAOB attest engagement and expresses no audit opinion."
+ "non_cpa_boundary": "Great Node provides deterministic cryptographic state-verification software and evidence; it is not an AICPA/PCAOB attest engagement and expresses no audit opinion.",
+ "t_custody": 0,
+ "evidence_shape": "onchain-control-mpt-v1",
+ "x402_pr": "https://github.com/x402-foundation/x402/pull/4695",
+ "opentimestamps_proof_sha256": "f46a07f47cd5cf3f8b852334be1eb3f2cbd22d25b322128ab1d654a7afd950fc"
 }
