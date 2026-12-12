@@ -4,6 +4,7 @@
  "sealed_at_utc": "2026-12-12T01:49:12.883432Z",
  "merkle_root_sha256": "7d3bd29018889c974a889db85f8e9228ae6237ae49c245afd775c95c76b3ea3f",
  "snapshot_file_sha256": "efb2c92c1f939295b87ccfd990ba99090895511a12996690ab1352a0f650fd24",
+ "opentimestamps_proof": "transparency/seq1-root.txt.ots (Bitcoin calendar attestations; block confirmation pending)",
  "signer_kid_active": "sandbox-dev-383357a2699e",
  "key_status": "SANDBOX_DEV operational key; production key at pilot onboarding key ceremony",
  "verified_safes": [
@@ -11,112 +12,1692 @@
    "label": "GnosisDAO Safe",
    "address": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
    "chain_id": 1,
-   "decision": "EXPOSURE",
-   "block_number": 26610951,
-   "kid": "sandbox-dev-383357a2699e",
-   "signature_verified_offline": true
+   "proved_in_evm": {
+    "decision": "EXPOSURE",
+    "block_number": 26610951,
+    "signature_verified_offline": true,
+    "signer_kid": "sandbox-dev-383357a2699e"
+   },
+   "external_assumptions": [
+    "Safe label is public-registry metadata, not chain state"
+   ]
   },
   {
    "label": "Balancer Managed Treasury / Foundation Treasury Safe (5-of-7)",
    "address": "0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89",
    "chain_id": 1,
-   "decision": "EXPOSURE",
-   "block_number": 26610953,
-   "kid": "sandbox-dev-383357a2699e",
-   "signature_verified_offline": true
+   "proved_in_evm": {
+    "decision": "EXPOSURE",
+    "block_number": 26610953,
+    "signature_verified_offline": true,
+    "signer_kid": "sandbox-dev-383357a2699e"
+   },
+   "external_assumptions": [
+    "Safe label is public-registry metadata, not chain state"
+   ]
   }
  ],
  "verified_coins": [
   {
    "address": "0x0000000000085d4780b73119b644ae5ecd22b376",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 8,
-   "checked_at": "2026-12-12T01:43:18+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "SEIZE",
+      "function": "destroyBlackFunds(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Confiscation: destroys a target address's balance without holder consent. Strongest privilege in the contract; the GENIUS diligence question in one function. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf3bdc228",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "RESCUE",
+      "function": "reclaimEther(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction). Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x9a6a30a4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "RESCUE",
+      "function": "reclaimToken(address,address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction). Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x88ee39cc",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "FREEZE",
+      "function": "setBlacklisted(address,bool)",
+      "inference": "fallback-owner",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xd01dd6d2",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "OWNERSHIP",
+      "function": "transferOwnership(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf2fde38b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (contract-unidentified)",
+      "callable_by": "0x0000000000075efbee23fe2de1bd0b7690883cc9",
+      "category": "FEE_ADMIN",
+      "function": "setChainReserveFeed(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Fee-parameter control: can impose or change transfer fees taken by the issuer. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xecae1e0c",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": "0xdbc97a631c2fee80417d5d69f32b198c8c39c27e",
+     "inference": "direct",
+     "is_proxy": true,
+     "note": "implementation() getter (non-1967 layout).",
+     "pattern": "custom-getter"
+    },
+    "checked_at": "2026-12-12T01:43:18+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 4,
-   "checked_at": "2026-12-12T01:43:29+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "ROLE_ADMIN",
+      "function": "grantRole(bytes32,address)",
+      "inference": "unknown",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x2f2ff15d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "ROLE_ADMIN",
+      "function": "revokeRole(bytes32,address)",
+      "inference": "unknown",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0xd547741f",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": null,
+     "inference": "none",
+     "is_proxy": false,
+     "note": "No upgrade mechanism detected via slots/getters/deprecate probe. Exotic proxy layouts need source review.",
+     "pattern": "none-detected"
+    },
+    "checked_at": "2026-12-12T01:43:29+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 6,
-   "checked_at": "2026-12-12T01:43:39+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "ROLE_ADMIN",
+      "function": "setMinter(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xfca3b5aa",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "OWNERSHIP",
+      "function": "acceptOwnership()",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x79ba5097",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "OWNERSHIP",
+      "function": "renounceOwnership()",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x715018a6",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "view"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "OWNERSHIP",
+      "function": "transferOwnership(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf2fde38b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": null,
+     "inference": "none",
+     "is_proxy": false,
+     "note": "No upgrade mechanism detected via slots/getters/deprecate probe. Exotic proxy layouts need source review.",
+     "pattern": "none-detected"
+    },
+    "checked_at": "2026-12-12T01:43:39+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 2,
-   "checked_at": "2026-12-12T01:43:51+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(address,uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x9dc29fac",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": null,
+     "inference": "none",
+     "is_proxy": false,
+     "note": "No upgrade mechanism detected via slots/getters/deprecate probe. Exotic proxy layouts need source review.",
+     "pattern": "none-detected"
+    },
+    "checked_at": "2026-12-12T01:43:51+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "chain_id": 1,
-   "paused": false,
-   "privileged_function_count": 23,
-   "checked_at": "2026-12-12T01:44:01+00:00"
+   "proved_in_evm": {
+    "paused": false,
+    "privileged_functions": [
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "RESCUE",
+      "function": "reclaimToken()",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0xfff28137",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:ASSET_PROTECTION_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "FREEZE",
+      "function": "freeze(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0x8d1fdf2f",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:ASSET_PROTECTION_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "FREEZE",
+      "function": "freezeBatch(address[])",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0x4cfd7a57",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:ASSET_PROTECTION_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "FREEZE",
+      "function": "unfreeze(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0x45c8b1a6",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:ASSET_PROTECTION_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "FREEZE",
+      "function": "unfreezeBatch(address[])",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xfd89d324",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:ASSET_PROTECTION_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "FREEZE",
+      "function": "wipeFrozenAddress(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xe2f72f03",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SUPPLY_CONTROLLER_ROLE",
+      "callable_by": null,
+      "category": "MINT",
+      "function": "increaseSupply(uint256)",
+      "inference": "direct (role-chain)",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed.",
+      "selector": "0xb921e163",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SUPPLY_CONTROLLER_ROLE",
+      "callable_by": null,
+      "category": "MINT",
+      "function": "increaseSupplyToAddress(uint256,address)",
+      "inference": "direct (role-chain)",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed.",
+      "selector": "0x076bdc36",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SUPPLY_CONTROLLER_ROLE",
+      "callable_by": null,
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "direct (role-chain)",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:PAUSE_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "PAUSE",
+      "function": "pause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x8456cb59",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:PAUSE_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "PAUSE",
+      "function": "unpause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x3f4ba83a",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:PENDING_ADMIN",
+      "callable_by": null,
+      "category": "ROLE_ADMIN",
+      "function": "acceptDefaultAdminTransfer()",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xcefc1429",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "beginDefaultAdminTransfer(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x634e93da",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "cancelDefaultAdminTransfer()",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xd602b9fd",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "changeDefaultAdminDelay(uint48)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x649a5ec7",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "grantRole(bytes32,address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x2f2ff15d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "revokeRole(bytes32,address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xd547741f",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "rollbackDefaultAdminDelay()",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x0aa6220b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "category": "ROLE_ADMIN",
+      "function": "setSupplyControl(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x52e5a050",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SUPPLY_CONTROLLER_ROLE",
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "direct (role-chain)",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SUPPLY_CONTROLLER_ROLE",
+      "callable_by": null,
+      "category": "BURN",
+      "function": "decreaseSupply(uint256)",
+      "inference": "direct (role-chain)",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path.",
+      "selector": "0x98e52f9a",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SUPPLY_CONTROLLER_ROLE",
+      "callable_by": null,
+      "category": "BURN",
+      "function": "decreaseSupplyFromAddress(uint256,address)",
+      "inference": "direct (role-chain)",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path.",
+      "selector": "0x1f17c083",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SPENT",
+      "callable_by": null,
+      "category": "SETUP",
+      "function": "initialize(uint48,address,address,address)",
+      "inference": "direct (spent-probe)",
+      "risk_notes": "One-time setup: runs once, then can never run again. Counted only when it is the contract's single initializer and a static call proves it spent (see _is_sole_initializer); versioned initializeV2* functions are upgrade scaffolding, not powers.",
+      "selector": "0xa278caed",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {
+     "ASSET_PROTECTION_ROLE": {
+      "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "role_id": "0xe3e4f9d7569515307c0cdec302af069a93c9e33f325269bac70e6e22465a9796"
+     },
+     "DEFAULT_ADMIN_ROLE": {
+      "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "role_id": "0x0000000000000000000000000000000000000000000000000000000000000000"
+     },
+     "PAUSE_ROLE": {
+      "address": "0x3af3e85f4f97de7ad0f000b724fb77fe5ffc024b",
+      "role_id": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d"
+     }
+    },
+    "proxy": {
+     "implementation": "0x8c35caa5fd5bdc64b6b11344ad57594a3676256a",
+     "inference": "direct",
+     "is_proxy": true,
+     "note": "zeppelinos implementation slot. Findings below describe the CURRENT implementation only; re-check on every upgrade.",
+     "pattern": "zeppelinos"
+    },
+    "checked_at": "2026-12-12T01:44:01+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x853d955acef822db058eb8505911ed77f175b99e",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 7,
-   "checked_at": "2026-12-12T01:44:15+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "PAUSE",
+      "function": "COLLATERAL_RATIO_PAUSER()",
+      "inference": "unknown",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x54505517",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "view"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "PAUSE",
+      "function": "collateral_ratio_paused()",
+      "inference": "unknown",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x87a140c3",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "view"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "ROLE_ADMIN",
+      "function": "grantRole(bytes32,address)",
+      "inference": "unknown",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x2f2ff15d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "ROLE_ADMIN",
+      "function": "revokeRole(bytes32,address)",
+      "inference": "unknown",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0xd547741f",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "FEE_ADMIN",
+      "function": "setMintingFee(uint256)",
+      "inference": "unknown",
+      "risk_notes": "Fee-parameter control: can impose or change transfer fees taken by the issuer. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x238a4709",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "FEE_ADMIN",
+      "function": "setRedemptionFee(uint256)",
+      "inference": "unknown",
+      "risk_notes": "Fee-parameter control: can impose or change transfer fees taken by the issuer. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x7dbc1df0",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": null,
+     "inference": "none",
+     "is_proxy": false,
+     "note": "No upgrade mechanism detected via slots/getters/deprecate probe. Exotic proxy layouts need source review.",
+     "pattern": "none-detected"
+    },
+    "checked_at": "2026-12-12T01:44:15+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 7,
-   "checked_at": "2026-12-12T01:44:26+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "RESCUE",
+      "function": "rescueTokens(address,uint256,address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction). Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xb37fd190",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "FREEZE",
+      "function": "addToBlacklist(address,bool)",
+      "inference": "fallback-owner",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf298f42c",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "FREEZE",
+      "function": "removeFromBlacklist(address,bool)",
+      "inference": "fallback-owner",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xc336a084",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "MINT",
+      "function": "mint(uint256,address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x94bf804d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "ROLE_ADMIN",
+      "function": "grantRole(bytes32,address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x2f2ff15d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:DEFAULT_ADMIN_ROLE",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "ROLE_ADMIN",
+      "function": "revokeRole(bytes32,address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xd547741f",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (timelock-contract)",
+      "callable_by": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "category": "BURN",
+      "function": "redeem(uint256,address,address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xba087652",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {
+     "DEFAULT_ADMIN_ROLE": {
+      "address": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+      "role_id": "0x0000000000000000000000000000000000000000000000000000000000000000"
+     }
+    },
+    "proxy": {
+     "implementation": null,
+     "inference": "none",
+     "is_proxy": false,
+     "note": "No upgrade mechanism detected via slots/getters/deprecate probe. Exotic proxy layouts need source review.",
+     "pattern": "none-detected"
+    },
+    "checked_at": "2026-12-12T01:44:26+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
    "chain_id": 1,
-   "paused": false,
-   "privileged_function_count": 14,
-   "checked_at": "2026-12-12T01:44:38+00:00"
+   "proved_in_evm": {
+    "paused": false,
+    "privileged_functions": [
+     {
+      "access_control": "role:rescuer (zero-address)",
+      "callable_by": "0x0000000000000000000000000000000000000000",
+      "category": "RESCUE",
+      "function": "rescueERC20(address,address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0xb2118a8d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+      "category": "RESCUE",
+      "function": "updateRescuer(address)",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0x2ab60045",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:blacklister (eoa)",
+      "callable_by": "0x0a06be16275b95a7d2567fbdae118b36c7da78f9",
+      "category": "FREEZE",
+      "function": "blacklist(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xf9f92be4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:blacklister (eoa)",
+      "callable_by": "0x0a06be16275b95a7d2567fbdae118b36c7da78f9",
+      "category": "FREEZE",
+      "function": "unBlacklist(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0x1a895266",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+      "category": "FREEZE",
+      "function": "updateBlacklister(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xad38bf22",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0xe982615d461dd5cd06575bbea87624fda4e3de17",
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:pauser (eoa)",
+      "callable_by": "0x4914f61d25e5c567143774b76edbf4d5109a8566",
+      "category": "PAUSE",
+      "function": "pause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x8456cb59",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:pauser (eoa)",
+      "callable_by": "0x4914f61d25e5c567143774b76edbf4d5109a8566",
+      "category": "PAUSE",
+      "function": "unpause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x3f4ba83a",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+      "category": "PAUSE",
+      "function": "updatePauser(address)",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x554bab3c",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0xe982615d461dd5cd06575bbea87624fda4e3de17",
+      "category": "ROLE_ADMIN",
+      "function": "configureMinter(address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x4e44d956",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0xe982615d461dd5cd06575bbea87624fda4e3de17",
+      "category": "ROLE_ADMIN",
+      "function": "removeMinter(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x3092afd5",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+      "category": "ROLE_ADMIN",
+      "function": "updateMasterMinter(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xaa20e1e4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+      "category": "OWNERSHIP",
+      "function": "transferOwnership(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf2fde38b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:minter",
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "direct (source-read)",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+     "inference": "direct",
+     "is_proxy": true,
+     "note": "zeppelinos implementation slot. Findings below describe the CURRENT implementation only; re-check on every upgrade.",
+     "pattern": "zeppelinos"
+    },
+    "checked_at": "2026-12-12T01:44:38+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
    "chain_id": 1,
-   "paused": false,
-   "privileged_function_count": 10,
-   "checked_at": "2026-12-12T01:44:51+00:00"
+   "proved_in_evm": {
+    "paused": false,
+    "privileged_functions": [
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "SEIZE",
+      "function": "destroyBlackFunds(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Confiscation: destroys a target address's balance without holder consent. Strongest privilege in the contract; the GENIUS diligence question in one function. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf3bdc228",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "UPGRADE",
+      "function": "deprecate(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Logic replacement: every guarantee above can be rewritten by whoever holds this. Any attestation of this contract MUST be re-checked after an upgrade. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x0753c30c",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "FREEZE",
+      "function": "addBlackList(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x0ecb93c0",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "FREEZE",
+      "function": "removeBlackList(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xe4997dc5",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "MINT",
+      "function": "issue(uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xcc872b66",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "PAUSE",
+      "function": "unpause()",
+      "inference": "fallback-owner",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x3f4ba83a",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "PAUSE",
+      "function": "pause()",
+      "inference": "fallback-owner",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0x8456cb59",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "OWNERSHIP",
+      "function": "transferOwnership(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf2fde38b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "BURN",
+      "function": "redeem(uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xdb006a75",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (legacy-multisig-3-of-6)",
+      "callable_by": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "category": "FEE_ADMIN",
+      "function": "setParams(uint256,uint256)",
+      "inference": "fallback-owner",
+      "risk_notes": "Fee-parameter control: can impose or change transfer fees taken by the issuer. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xc0324c77",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "deprecated": false,
+     "implementation": null,
+     "inference": "direct",
+     "is_proxy": false,
+     "note": "Not a proxy: owner can redirect ALL calls via deprecate(). Functionally equivalent to an upgrade for diligence purposes.",
+     "pattern": "deprecate-redirect",
+     "upgraded_address": "0x0000000000000000000000000000000000000000"
+    },
+    "checked_at": "2026-12-12T01:44:51+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
    "chain_id": 1,
-   "paused": null,
-   "privileged_function_count": 2,
-   "checked_at": "2026-12-12T01:45:01+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x40c10f19",
+      "sig_candidates": 2,
+      "sig_source": "4byte-earliest",
+      "state_mutability": null
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x42966c68",
+      "sig_candidates": 2,
+      "sig_source": "4byte-earliest",
+      "state_mutability": null
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": null,
+     "inference": "none",
+     "is_proxy": false,
+     "note": "No upgrade mechanism detected via slots/getters/deprecate probe. Exotic proxy layouts need source review.",
+     "pattern": "none-detected"
+    },
+    "checked_at": "2026-12-12T01:45:01+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
    "chain_id": 8453,
-   "paused": false,
-   "privileged_function_count": 14,
-   "checked_at": "2026-12-12T01:45:41+00:00"
+   "proved_in_evm": {
+    "paused": false,
+    "privileged_functions": [
+     {
+      "access_control": "role:rescuer (zero-address)",
+      "callable_by": "0x0000000000000000000000000000000000000000",
+      "category": "RESCUE",
+      "function": "rescueERC20(address,address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0xb2118a8d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xc25a042ae1a6350f4236139150ea6eff4f7d9b51",
+      "category": "RESCUE",
+      "function": "updateRescuer(address)",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0x2ab60045",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:blacklister (eoa)",
+      "callable_by": "0x8415c913a925586b5169b0322f6ead8f5c9a1ead",
+      "category": "FREEZE",
+      "function": "blacklist(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xf9f92be4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:blacklister (eoa)",
+      "callable_by": "0x8415c913a925586b5169b0322f6ead8f5c9a1ead",
+      "category": "FREEZE",
+      "function": "unBlacklist(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0x1a895266",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xc25a042ae1a6350f4236139150ea6eff4f7d9b51",
+      "category": "FREEZE",
+      "function": "updateBlacklister(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xad38bf22",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0x114b64a8bf7bf0ab2a8a64a3e348307bd568726e",
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:pauser (eoa)",
+      "callable_by": "0xfa223f7bb88c8df670bb3acdf16fcb3abbc01c50",
+      "category": "PAUSE",
+      "function": "pause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x8456cb59",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:pauser (eoa)",
+      "callable_by": "0xfa223f7bb88c8df670bb3acdf16fcb3abbc01c50",
+      "category": "PAUSE",
+      "function": "unpause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x3f4ba83a",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xc25a042ae1a6350f4236139150ea6eff4f7d9b51",
+      "category": "PAUSE",
+      "function": "updatePauser(address)",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x554bab3c",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0x114b64a8bf7bf0ab2a8a64a3e348307bd568726e",
+      "category": "ROLE_ADMIN",
+      "function": "configureMinter(address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x4e44d956",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0x114b64a8bf7bf0ab2a8a64a3e348307bd568726e",
+      "category": "ROLE_ADMIN",
+      "function": "removeMinter(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x3092afd5",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xc25a042ae1a6350f4236139150ea6eff4f7d9b51",
+      "category": "ROLE_ADMIN",
+      "function": "updateMasterMinter(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xaa20e1e4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0xc25a042ae1a6350f4236139150ea6eff4f7d9b51",
+      "category": "OWNERSHIP",
+      "function": "transferOwnership(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf2fde38b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:minter",
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "direct (source-read)",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+     "inference": "direct",
+     "is_proxy": true,
+     "note": "zeppelinos implementation slot. Findings below describe the CURRENT implementation only; re-check on every upgrade.",
+     "pattern": "zeppelinos"
+    },
+    "checked_at": "2026-12-12T01:45:41+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
    "chain_id": 8453,
-   "paused": false,
-   "privileged_function_count": 14,
-   "checked_at": "2026-12-12T01:45:54+00:00"
+   "proved_in_evm": {
+    "paused": false,
+    "privileged_functions": [
+     {
+      "access_control": "role:rescuer (zero-address)",
+      "callable_by": "0x0000000000000000000000000000000000000000",
+      "category": "RESCUE",
+      "function": "rescueERC20(address,address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0xb2118a8d",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0x3abd6f64a422225e61e435bae41db12096106df7",
+      "category": "RESCUE",
+      "function": "updateRescuer(address)",
+      "inference": "direct",
+      "risk_notes": "Token rescue: moves tokens locked in the contract itself to a chosen address. A live rescuer can drain whatever is stuck in the contract; an empty rescuer role is a power nobody holds yet (the owner can fill it in one transaction).",
+      "selector": "0x2ab60045",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:blacklister (eoa)",
+      "callable_by": "0x1f2e3a640175d20ac31ed523b6733b977173e277",
+      "category": "FREEZE",
+      "function": "blacklist(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xf9f92be4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:blacklister (eoa)",
+      "callable_by": "0x1f2e3a640175d20ac31ed523b6733b977173e277",
+      "category": "FREEZE",
+      "function": "unBlacklist(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0x1a895266",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0x3abd6f64a422225e61e435bae41db12096106df7",
+      "category": "FREEZE",
+      "function": "updateBlacklister(address)",
+      "inference": "direct",
+      "risk_notes": "Address-level freeze: immobilizes funds (no transfer in/out). Regulatory tool; tail risk to holders if the freeze key is misused or compelled.",
+      "selector": "0xad38bf22",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:pauser (eoa)",
+      "callable_by": "0xd3571b3bc51cecff49194ad67afffc648d5e07b4",
+      "category": "PAUSE",
+      "function": "pause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x8456cb59",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:pauser (eoa)",
+      "callable_by": "0xd3571b3bc51cecff49194ad67afffc648d5e07b4",
+      "category": "PAUSE",
+      "function": "unpause()",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x3f4ba83a",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0x3abd6f64a422225e61e435bae41db12096106df7",
+      "category": "PAUSE",
+      "function": "updatePauser(address)",
+      "inference": "direct",
+      "risk_notes": "Global transfer halt. Liveness risk: a paused token cannot move until unpaused by the pauser key.",
+      "selector": "0x554bab3c",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+      "category": "ROLE_ADMIN",
+      "function": "configureMinter(address,uint256)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x4e44d956",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:masterMinter (contract-unidentified)",
+      "callable_by": "0x2230393edad0299b7e7b59f20aa856cd1bed52e1",
+      "category": "ROLE_ADMIN",
+      "function": "removeMinter(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0x3092afd5",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0x3abd6f64a422225e61e435bae41db12096106df7",
+      "category": "ROLE_ADMIN",
+      "function": "updateMasterMinter(address)",
+      "inference": "direct",
+      "risk_notes": "Role administration: decides WHO holds mint/freeze/pause power. Compromise here is compromise of the downstream privilege.",
+      "selector": "0xaa20e1e4",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:owner (eoa)",
+      "callable_by": "0x3abd6f64a422225e61e435bae41db12096106df7",
+      "category": "OWNERSHIP",
+      "function": "transferOwnership(address)",
+      "inference": "fallback-owner",
+      "risk_notes": "Meta-privilege: reassigns the owner role, which (directly or via role admins) controls all other privileges. Access control INFERRED: no dedicated role getter found for this function; assumed owner-gated. Verify against source.",
+      "selector": "0xf2fde38b",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:minter",
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(uint256)",
+      "inference": "direct (source-read)",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path.",
+      "selector": "0x42966c68",
+      "sig_candidates": null,
+      "sig_source": "sourcify-exact_match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+     "inference": "direct",
+     "is_proxy": true,
+     "note": "zeppelinos implementation slot. Findings below describe the CURRENT implementation only; re-check on every upgrade.",
+     "pattern": "zeppelinos"
+    },
+    "checked_at": "2026-12-12T01:45:54+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   },
   {
    "address": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
    "chain_id": 8453,
-   "paused": null,
-   "privileged_function_count": 3,
-   "checked_at": "2026-12-12T01:46:06+00:00"
+   "proved_in_evm": {
+    "paused": null,
+    "privileged_functions": [
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "MINT",
+      "function": "mint(address,uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply creation. Unbounded mint authority = dilution risk if the minter key is compromised or misused; check per-minter allowances where exposed. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x40c10f19",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": null,
+      "callable_by": null,
+      "category": "BURN",
+      "function": "burn(address,uint256)",
+      "inference": "unknown",
+      "risk_notes": "Supply destruction. Holder-initiated burns are benign; privileged burns paired with freeze/seize complete the confiscation path. Access control UNKNOWN: no role getter resolved. Source review required before attesting.",
+      "selector": "0x9dc29fac",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     },
+     {
+      "access_control": "role:SPENT",
+      "callable_by": null,
+      "category": "SETUP",
+      "function": "initialize(string,string)",
+      "inference": "direct (spent-probe)",
+      "risk_notes": "One-time setup: runs once, then can never run again. Counted only when it is the contract's single initializer and a static call proves it spent (see _is_sole_initializer); versioned initializeV2* functions are upgrade scaffolding, not powers.",
+      "selector": "0x4cd88b76",
+      "sig_candidates": null,
+      "sig_source": "sourcify-match",
+      "state_mutability": "nonpayable"
+     }
+    ],
+    "access_control_roles": {},
+    "proxy": {
+     "implementation": "0x1833c6171e0a3389b156eaedb301cffbf328b463",
+     "inference": "direct",
+     "is_proxy": true,
+     "note": "eip-1967 implementation slot. Findings below describe the CURRENT implementation only; re-check on every upgrade.",
+     "pattern": "eip-1967"
+    },
+    "checked_at": "2026-12-12T01:46:06+00:00"
+   },
+   "external_assumptions": [
+    "Token name/symbol labels are registry metadata, not chain state"
+   ]
   }
  ],
  "timeout_certs": [
