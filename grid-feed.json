@@ -1,0 +1,889 @@
+{
+ "index": "Great Node \u2014 Systemic-Exposure Grid Feed (mastercopy \u00d7 fallback handler)",
+ "type": "systemic_exposure_grid_feed",
+ "status": "PUBLISHED \u2014 Dec 12, 2026 (CST), on the operator tap; append-only, never edited in place",
+ "generated_at_utc": "2026-12-13T03:47:30Z",
+ "generated_from": "singularity-repository/registry.json (reconciled, post-annotation; sha256 4e19e6ce67f4f625af964f249400630dfa51aa50306352500ee75f880fba1657) + causality-collapse-2026-12-12/ws-b-grid.json (Workstream B computed grid, S-3) + thesis-leverage-2026-12-12/census v1.0.3 verdict-bound pack (WS-F). Regenerated Dec 12, 2026 on Mike's order; supersedes the stale staged feed preserved as grid-feed.STALE-v1root.json.",
+ "t_custody": 0,
+ "settle_live": 0,
+ "custody": "t_custody = 0 \u2014 this feed records public chain state only; no keys, no funds, no asset movement. SETTLE_LIVE = 0 \u2014 nothing in this feed settles, moves, or routes funds.",
+ "evidence_shape": "onchain-control-mpt-v1",
+ "key_status": "SANDBOX_DEV operational key; production key at pilot onboarding key ceremony",
+ "signer": "Published on Mike tap, Dec 12, 2026 (22:00 CST; informed code-execution consent 22:03 CST). SANDBOX_DEV operational key lineage; production key at ceremony #12.",
+ "non_cpa_boundary": "Great Node provides deterministic cryptographic state-verification software and evidence; it is not an AICPA/PCAOB attest engagement and expresses no audit opinion.",
+ "entity": "Bastion Ascent Group DAO LLC",
+ "evidence_pins": {
+  "ethereum": {
+   "chain": "ethereum",
+   "chain_id": 1,
+   "block_number": 26618138
+  },
+  "base": {
+   "chain": "base",
+   "chain_id": 8453,
+   "block_number": 69680605
+  },
+  "semantics": "These are the evidence pins: the blocks the underlying handler reads were taken at (Ethereum 26,618,138 / Base 69,680,605). Every count in this feed is a statement about chain state at those pins and says nothing about any later block; a change after a pin is invisible until the next pass."
+ },
+ "universe": {
+  "targets": 55,
+  "eligible_safes": 54,
+  "absence_certificates": 1,
+  "excluded": {
+   "id": "C31",
+   "note": "Excluded upstream (CERT_NON_SAFE / not a deployed Safe) \u2014 the 1 absence certificate; not in the 54."
+  },
+  "eligible_safe_ids": [
+   "C01",
+   "C02",
+   "C03",
+   "C04",
+   "C05",
+   "C06",
+   "C07",
+   "C08",
+   "C09",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "C30",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C36",
+   "C37",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C42",
+   "C43",
+   "C44",
+   "C45",
+   "C46",
+   "C47",
+   "C48",
+   "C49",
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54",
+   "C55"
+  ],
+  "semantics": "The universe is the 55-target census: 54 eligible deployed Safes plus 1 absence certificate (C31). Every count in this feed covers the 54 eligible Safes only.",
+  "standing_caveat": "Universe-bound superlatives (Dec 12, 2026, Lanes 1+2): every 'largest / only / blast radius 1' in this registry is a statement about the curated 54-Safe universe (Ethereum + Base). The global Safe population has never been scanned; S-4's and S-8's superlatives carry this bound. Separately, the census verdict split reads 41 plain EXPOSURE / 11 module-carrying plain EXPOSURE / 2 EXPOSURE_VIA_MODULE (Lane 2, U-19) \u2014 the VIA_MODULE label is issuable only where a guard is present."
+ },
+ "axes": {
+  "mastercopy_axis": {
+   "registry_entry": "S-1",
+   "status": "VERIFIED",
+   "distinct_mastercopies": 5,
+   "top_singleton": {
+    "address": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "population": 34,
+    "share_pct": 63.0
+   },
+   "version_family": {
+    "version": "Safe v1.3.0",
+    "population": 42,
+    "note": "34 on the Ethereum v1.3.0 singleton plus 8 on the Base canonical v1.3.0 singleton."
+   },
+   "distribution": [
+    {
+     "address": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+     "label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+     "population": 34,
+     "blast_radius_mastercopy_alone": 34,
+     "share_pct": 63.0,
+     "members": [
+      "C05",
+      "C06",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C17",
+      "C18",
+      "C19",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C38",
+      "C39",
+      "C41",
+      "C42",
+      "C44",
+      "C45",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C54",
+      "C55"
+     ]
+    },
+    {
+     "address": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+     "label": "Safe v1.3.0 \u2014 Base canonical singleton",
+     "population": 8,
+     "blast_radius_mastercopy_alone": 8,
+     "share_pct": 14.8,
+     "members": [
+      "C02",
+      "C03",
+      "C04",
+      "C14",
+      "C15",
+      "C30",
+      "C32",
+      "C43"
+     ]
+    },
+    {
+     "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+     "label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+     "population": 8,
+     "blast_radius_mastercopy_alone": 8,
+     "share_pct": 14.8,
+     "members": [
+      "C07",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C40",
+      "C46",
+      "C53"
+     ]
+    },
+    {
+     "address": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+     "label": "Safe v1.4.1 \u2014 Base singleton",
+     "population": 2,
+     "blast_radius_mastercopy_alone": 2,
+     "share_pct": 3.7,
+     "members": [
+      "C16",
+      "C33"
+     ]
+    },
+    {
+     "address": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+     "label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+     "population": 2,
+     "blast_radius_mastercopy_alone": 2,
+     "share_pct": 3.7,
+     "members": [
+      "C01",
+      "C20"
+     ]
+    }
+   ],
+   "semantics": "Sharing a mastercopy means these Safes execute the same singleton code: a defect in that one code base reaches every Safe counted here at once. It asserts shared code only; it does not assert shared owners, shared keys, or common management."
+  },
+  "handler_axis": {
+   "registry_entry": "S-2",
+   "status": "VERIFIED",
+   "slot": "0x6c9a6c4a39284e37ed1cf53d337577d14212a4870fb976a4366c693b939918d5",
+   "distinct_handlers_nonzero": 5,
+   "zero_state": {
+    "address": "0x0000000000000000000000000000000000000000",
+    "label": "ZERO \u2014 no handler set",
+    "population": 1,
+    "safe": "C39",
+    "semantics": "C39 has no handler set, so there is no shared handler contract to fail; the zero column's count of 1 is the trivial single-Safe count, not a shared-component blast radius. C39 is carried as its own state, never folded into the handler denominators."
+   },
+   "safes_with_handler": 53,
+   "safes_zero_handler": 1,
+   "distribution": [
+    {
+     "address": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+     "label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+     "population": 31,
+     "blast_radius_handler_alone": 31,
+     "share_pct": 57.4,
+     "members": [
+      "C05",
+      "C06",
+      "C08",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C17",
+      "C18",
+      "C19",
+      "C23",
+      "C24",
+      "C25",
+      "C27",
+      "C29",
+      "C30",
+      "C33",
+      "C38",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C54",
+      "C55"
+     ],
+     "identity": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+     "chains": [
+      1,
+      8453
+     ],
+     "evidence_grade": "VERIFIED \u2014 Sourcify exact_match (chain 1) + explorer verified records both chains agree on name/compiler/ABI; attribution PRIMARY SOURCE (Safe deployments repo + explorer label)"
+    },
+    {
+     "address": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+     "label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+     "population": 9,
+     "blast_radius_handler_alone": 9,
+     "share_pct": 16.7,
+     "members": [
+      "C07",
+      "C16",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C40",
+      "C46",
+      "C53"
+     ],
+     "identity": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+     "chains": [
+      1,
+      8453
+     ],
+     "evidence_grade": "VERIFIED \u2014 Sourcify exact_match both chains; attribution PRIMARY SOURCE (Safe deployments repo + explorer label)"
+    },
+    {
+     "address": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+     "label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+     "population": 5,
+     "blast_radius_handler_alone": 5,
+     "share_pct": 9.3,
+     "members": [
+      "C02",
+      "C21",
+      "C22",
+      "C26",
+      "C28"
+     ],
+     "identity": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+     "chains": [
+      1,
+      8453
+     ],
+     "evidence_grade": "VERIFIED identity \u2014 Sourcify exact_match (chain 1) + explorer verified records both chains agree; attribution PRIMARY SOURCE for the deployment instance (CoW Protocol's own docs), with a stated negative: no Safe-ecosystem attribution exists"
+    },
+    {
+     "address": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+     "label": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+     "population": 5,
+     "blast_radius_handler_alone": 5,
+     "share_pct": 9.3,
+     "members": [
+      "C03",
+      "C04",
+      "C14",
+      "C15",
+      "C32"
+     ],
+     "identity": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+     "chains": [
+      8453
+     ],
+     "evidence_grade": "VERIFIED \u2014 Sourcify exact_match; attribution + same-code claim PRIMARY SOURCE (Safe deployments repo states both addresses and the shared codeHash; explorer label agrees)"
+    },
+    {
+     "address": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+     "label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+     "population": 3,
+     "blast_radius_handler_alone": 3,
+     "share_pct": 5.6,
+     "members": [
+      "C01",
+      "C09",
+      "C20"
+     ],
+     "identity": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+     "chains": [
+      1
+     ],
+     "evidence_grade": "VERIFIED \u2014 Sourcify match + Etherscan verified record agree on name/compiler/ABI; attribution PRIMARY SOURCE (Safe deployments repo + explorer label)"
+    },
+    {
+     "address": "0x0000000000000000000000000000000000000000",
+     "label": "ZERO \u2014 no handler set",
+     "population": 1,
+     "blast_radius_handler_alone": 1,
+     "share_pct": 1.9,
+     "members": [
+      "C39"
+     ]
+    }
+   ],
+   "code_identity_counts": {
+    "denominator": "53 Safes with a non-zero handler",
+    "byte_identical_v130_compatibility_code": 36,
+    "any_compatibility_fallback_handler": 45,
+    "any_safe_default_any_vintage": 48,
+    "active_non_default_choice": 5,
+    "as_recorded": {
+     "byte_identical_v130_compatibility_code": "36 of 53 non-zero Safes",
+     "any_compatibility_fallback_handler": "45 of 53",
+     "any_safe_default_any_vintage": "48 of 53",
+     "active_non_default_choice": "5 (the ExtensibleFallbackHandler Safes)"
+    },
+    "semantics": "Counted by handler CODE, not by address: the v1.3.0 CompatibilityFallbackHandler exists at two addresses (canonical 0xf48f2b2d\u2026e5e4 with 31 Safes and the eip155 deployment 0x017062a1\u20263804 with 5 Safes) with one shared codeHash, so 36 of 53 handler-bearing Safes run byte-identical handler code; 45 of 53 run a CompatibilityFallbackHandler of some vintage; 48 of 53 run a Safe-ecosystem default of some vintage. Only 5 of 53 (the ExtensibleFallbackHandler Safes) are an active non-default choice."
+   },
+   "semantics": "S-2 is a DEFAULTS MONOCULTURE (WS-A falsifier, fired at full strength): handler sharing tracks version-default contracts set at Safe creation \u2014 inheritance, not chosen correlation. The edges are real (one handler defect reaches every Safe pointing at that code), but sharing must not be scored as independent organisational correlation, shared owners, or shared keys. Identities are named from primary sources (Safe deployments records + Sourcify exact matches; the ExtensibleFallbackHandler deployment is CoW Protocol's, per its own documentation)."
+  }
+ },
+ "grid": {
+  "registry_entry": "S-3",
+  "status": "DERIVED \u2014 computed from S-1 + S-2 evidence; not an independent measurement",
+  "derived_from": [
+   "S-1",
+   "S-2"
+  ],
+  "possible_cells": 30,
+  "occupied_cells": 11,
+  "empty_cells": 19,
+  "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination.",
+  "third_axis_note": "Safe v1.5.0's ModuleGuard is a third concentration axis this 2-D grid does not carry. No v1.5 Safe exists in the current universe (measured), so the grid is complete for its universe \u2014 and structurally incomplete for the next one. (Registry S-3 annotation, Dec 12, 2026.)",
+  "largest_cell": {
+   "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+   "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+   "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+   "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+   "population": 28,
+   "share_pct": 51.9,
+   "members": [
+    "C05",
+    "C06",
+    "C08",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C17",
+    "C18",
+    "C19",
+    "C23",
+    "C24",
+    "C25",
+    "C27",
+    "C29",
+    "C38",
+    "C41",
+    "C42",
+    "C44",
+    "C45",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52",
+    "C54",
+    "C55"
+   ]
+  },
+  "singleton_cells": [
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+    "population": 1,
+    "safe": "C33",
+    "safe_name": "Olympus Emergency Multisig (Base deployment, 2-of-7)"
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+    "population": 1,
+    "safe": "C16",
+    "safe_name": "Lido Automation Owner (Base)"
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x0000000000000000000000000000000000000000",
+    "handler_label": "ZERO \u2014 no handler set",
+    "population": 1,
+    "safe": "C39",
+    "safe_name": "karpatkey Endowment Manager Safe (2-of-6)"
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+    "handler_label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+    "population": 1,
+    "safe": "C09",
+    "safe_name": "ENS Meta-Gov Main Multisig"
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+    "handler_label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+    "population": 1,
+    "safe": "C02",
+    "safe_name": "Aerodrome Public Goods Fund"
+   }
+  ],
+  "concentration": {
+   "top1_cell_share_pct": 51.9,
+   "top3_cells_population": 41,
+   "top3_cells_share_pct": 75.9,
+   "one_line": "Top-3 cells hold 41 of 54 Safes (75.9%); the single largest cell alone holds 28 (51.9%)."
+  },
+  "falsifier": {
+   "stated_in_advance": "If the largest cell holds < 8 Safes, the grid's concentration claim weakens.",
+   "largest_cell_population": 28,
+   "fired": false,
+   "verdict": "NOT FIRED \u2014 largest cell holds 28 Safes (>= 8); the strong concentration framing stands."
+  },
+  "cells": [
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+    "population": 28,
+    "blast_radius_both_fail": 28,
+    "members": [
+     "C05",
+     "C06",
+     "C08",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C17",
+     "C18",
+     "C19",
+     "C23",
+     "C24",
+     "C25",
+     "C27",
+     "C29",
+     "C38",
+     "C41",
+     "C42",
+     "C44",
+     "C45",
+     "C47",
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52",
+     "C54",
+     "C55"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+    "handler_label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+    "population": 4,
+    "blast_radius_both_fail": 4,
+    "members": [
+     "C21",
+     "C22",
+     "C26",
+     "C28"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+    "handler_label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+    "population": 1,
+    "blast_radius_both_fail": 1,
+    "members": [
+     "C09"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x0000000000000000000000000000000000000000",
+    "handler_label": "ZERO \u2014 no handler set",
+    "population": 1,
+    "blast_radius_both_fail": 1,
+    "members": [
+     "C39"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+    "population": 2,
+    "blast_radius_both_fail": 2,
+    "members": [
+     "C30",
+     "C43"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+    "handler_label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+    "population": 1,
+    "blast_radius_both_fail": 1,
+    "members": [
+     "C02"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+    "population": 5,
+    "blast_radius_both_fail": 5,
+    "members": [
+     "C03",
+     "C04",
+     "C14",
+     "C15",
+     "C32"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+    "handler_label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+    "handler": "0x0000000000000000000000000000000000000000",
+    "handler_label": "ZERO \u2014 no handler set",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+    "population": 8,
+    "blast_radius_both_fail": 8,
+    "members": [
+     "C07",
+     "C34",
+     "C35",
+     "C36",
+     "C37",
+     "C40",
+     "C46",
+     "C53"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+    "handler_label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+    "handler_label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0x0000000000000000000000000000000000000000",
+    "handler_label": "ZERO \u2014 no handler set",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+    "population": 1,
+    "blast_radius_both_fail": 1,
+    "members": [
+     "C33"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+    "population": 1,
+    "blast_radius_both_fail": 1,
+    "members": [
+     "C16"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+    "handler_label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+    "handler_label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+    "handler": "0x0000000000000000000000000000000000000000",
+    "handler_label": "ZERO \u2014 no handler set",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+    "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.4.1, canonical deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+    "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+    "handler_label": "ExtensibleFallbackHandler (CoW Protocol / ComposableCoW deployment)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+    "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+    "handler_label": "CompatibilityFallbackHandler (Safe v1.3.0, eip155 deployment \u2014 same code as canonical 0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4)",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+    "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+    "handler_label": "DefaultCallbackHandler (Safe v1.1.1, canonical deployment)",
+    "population": 2,
+    "blast_radius_both_fail": 2,
+    "members": [
+     "C01",
+     "C20"
+    ],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   },
+   {
+    "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+    "handler": "0x0000000000000000000000000000000000000000",
+    "handler_label": "ZERO \u2014 no handler set",
+    "population": 0,
+    "blast_radius_both_fail": 0,
+    "members": [],
+    "semantics": "A cell counts the Safes that share both this mastercopy and this fallback handler at the evidence pins; its blast radius is the number of Safes reached if both that code base and that handler contract failed together. Cell membership asserts shared code and a shared handler contract only; it does not assert shared owners, shared keys, common management, or organisational coordination."
+   }
+  ]
+ },
+ "census_merkle_root": {
+  "merkle_root_sha256": "1afac589b1d339732880294a6b2650432dc4fa4bc0eb59b870bf95254f1aa057",
+  "schema": "greatnode/census-leaf/v1.0.3",
+  "leaves": 55,
+  "semantics_doc": "verdict-semantics-v1.0.3.json",
+  "semantics_hash": "f40a6c58871fd9bfac1ac4bee7b85a0d019cf32e2e06135c982d2a757ed97e9c",
+  "binding_statement": "Every leaf under the v1.0.3 schema commits to the interpretation, not just the bytes: the leaf preimage carries the target's artifact hash (sha256 of the canonical-JSON stapled legs, unchanged from v1) beside the verdict_axis value and subject_class issued for that target under this document. Changing any verdict, or changing this document, changes the root. A root cited without its schema tag and semantics hash is an unqualified citation.",
+  "leaf_preimage": "sha256( utf8(schema_tag) || 0x00 || artifact_hash(32B) || 0x00 || utf8(verdict_axis) || 0x00 || utf8(subject_class, '' when null) || 0x00 || semantics_hash(32B) )",
+  "verdict_tally": {
+   "EXPOSURE": 52,
+   "EXPOSURE_VIA_MODULE": 2,
+   "CERT_NON_SAFE": 1,
+   "note": "The 52 EXPOSURE leaves split 41 plain / 11 module-carrying plain (registry universe caveat); the 2 EXPOSURE_VIA_MODULE leaves are C41 and C44, whose bound meaning changed under v1.0.3 (the B8 correction, now inside the root). C31's certificate leaf is CERT_NON_SAFE."
+  },
+  "recheck": "Fully offline recompute: thesis-leverage-2026-12-12/census/scripts/reseal_v103.py re-derives this root from the retained census legs (0 RPC calls), re-asserts the v1 root from the manifest, and re-runs its verdict-flip / semantics-bump / byte-flip adversarial checks.",
+  "predecessor_root_v1": {
+   "merkle_root_sha256": "d75194c85db8168167d5d6552baee69bee5032bc4b0abdfa3c92e9ee3961d888",
+   "status": "HISTORICAL PREDECESSOR \u2014 superseded as this feed's census root by the v1.0.3 verdict-bound root above; retained for lineage only",
+   "note": "The v1 root binds proof BYTES only, not verdict semantics (its leaf preimages contain zero verdict words). It stays valid under its own bytes-only reading and is a second root over the same retained legs; it must never be cited as this feed's root or as binding any verdict, label, or count meaning."
+  }
+ },
+ "qualifiers": [
+  "Universe-bound superlatives (Dec 12, 2026, Lanes 1+2): every 'largest / only / blast radius 1' in this registry is a statement about the curated 54-Safe universe (Ethereum + Base). The global Safe population has never been scanned; S-4's and S-8's superlatives carry this bound. Separately, the census verdict split reads 41 plain EXPOSURE / 11 module-carrying plain EXPOSURE / 2 EXPOSURE_VIA_MODULE (Lane 2, U-19) \u2014 the VIA_MODULE label is issuable only where a guard is present.",
+  "Defaults monoculture (S-2, WS-A): 48 of 53 handler-bearing Safes run a Safe-ecosystem default handler of some vintage and 36 of 53 run byte-identical v1.3.0 CompatibilityFallbackHandler code; handler sharing is inheritance from version defaults set at Safe creation \u2014 real shared code, not chosen correlation.",
+  "Third axis (S-3): Safe v1.5.0's ModuleGuard is a third concentration axis this 2-D grid does not carry; no v1.5 Safe exists in this universe, so the grid is complete for its universe and structurally incomplete for the next one.",
+  "Zero column: C39 has no handler set, so there is no shared handler contract to fail; its column 'blast radius' of 1 is the trivial single-Safe count, not a shared-component radius. C39 is kept separate from the 53-Safe handler denominators.",
+  "C01's v1.1.1 label is by singleton identity with C20 (lane5 note), not a direct VERSION() read on C01.",
+  "Verdict split under the v1.0.3 root: 52 EXPOSURE (41 plain / 11 module-carrying plain) / 2 EXPOSURE_VIA_MODULE / 1 CERT_NON_SAFE. The VIA_MODULE label is issuable only where a guard is present."
+ ]
+}
