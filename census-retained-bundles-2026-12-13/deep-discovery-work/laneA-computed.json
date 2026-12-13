@@ -1,0 +1,1493 @@
+{
+ "rows": [
+  {
+   "id": "C01",
+   "chain": 1,
+   "addr": "0x8b4334d4812c530574bd4f2763fcd22de94a969b",
+   "face_t": 6,
+   "face_n": 11,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x0979f633ac8b35f17e2dd4a50ccbfab30ab25993",
+    "1:0x106b86d14f7febef29436d14f9ef7ccc5a2c4699",
+    "1:0x2d975be27dc534dca48d423c2e8a0d61f9b72b61",
+    "1:0x460eab9041d85be2ab8512896c5df9a8932d5b50",
+    "1:0x4ab8ec9dc7ffae83551cddc3778da21a94497332",
+    "1:0x4dbbdbd5a047200ea98546ce3531c0f7e4e4dcb2",
+    "1:0x575f7a57fce3567709f9e0a4b066a1d2835e5f4e",
+    "1:0x668193b5c71d22207e32e8b54d699c97c39dc9a8",
+    "1:0x8969ff7a0140dc935fd75d7ba27acd42793143f2",
+    "1:0xa9fae4d613adb44f23839a4c52c9ca6af25bbb4a",
+    "1:0xaec19b0bd5ea526b01862a3d766337e32a0c829e"
+   ],
+   "term_contracts": [],
+   "eff_cost": 6,
+   "n_term_eoa": 11,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C02",
+   "chain": 8453,
+   "addr": "0x834c0da026d5f933c2c18fa9f8ba7f1f792fda52",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [
+    [
+     "0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "8453:0x4e805029b8613d4fc5b4631c26e2c2e630d3724a",
+    "8453:0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4",
+    "8453:0x689f4db3a506ff1d66f0497c4536068637682189",
+    "8453:0xd044e9858fb4b9cfc12440685e51db438e77cf02",
+    "8453:0xe06e289e5bac548daf82e5b22793853e5bd91105"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C03",
+   "chain": 8453,
+   "addr": "0xbde0c70bdc242577c52dfad53389f82fd149ea5a",
+   "face_t": 4,
+   "face_n": 7,
+   "direct_non_eoa": [
+    [
+     "0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "8453:0x0b1227f61ea503dc0f212ebbedd66a43812d97af",
+    "8453:0x2c4f3af64e1a832deb10d98afaa71233794467f8",
+    "8453:0x3cc42a196321994e637156851a0b247034983e46",
+    "8453:0x4fb0f48121fad6f078c146a0b05a13b3917f8f68",
+    "8453:0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4",
+    "8453:0xd1c98509ea58832a65c786c18c89796127e8c7dd",
+    "8453:0xf9ee70ca46a894301f5821f854e49b1a4105b93c"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C04",
+   "chain": 8453,
+   "addr": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+   "face_t": 2,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "8453:0x4b705d1195ef91423cae924dcc69c92b29b05ea8",
+    "8453:0x4e90ff5f376f736b52a33433b120bd03e1c7e84d",
+    "8453:0xc08c1b8fd69a22a448fc014bee4a700d70726da7",
+    "8453:0xe7d71aea6fb8248d4fd4d5d5098d201674b531db",
+    "8453:0xf2989961bf987bdd6c86cd6b845b6faca194a8e4"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C05",
+   "chain": 1,
+   "addr": "0xd28b432f06cb64692379758b88b5fcdfc4f56922",
+   "face_t": 2,
+   "face_n": 2,
+   "direct_non_eoa": [
+    [
+     "0x9139b8b3f91237cb0aa7922b455d8460820afeb9",
+     "safe"
+    ],
+    [
+     "0x849d52316331967b6ff1198e5e32a0eb168d039d",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x0d5f947ff3f1eeb41f24e4e43495376562b69814",
+    "1:0x1b0c638616ed79db430edbf549ad9512ff4a8ed1",
+    "1:0x3242071b0b406b6661af2de1115cd46567ab0917",
+    "1:0x39c84c199cc8ae3c09d4bb3f2240f635f6bdce9a",
+    "1:0x4e288c2abc77a4d7c5583cdc9792731220a088cf",
+    "1:0x78e822503f91be5099915882c2a67f33a8a45401",
+    "1:0x964ae5ab627f1d536d5d5796734b7a44ad6531e3",
+    "1:0x9f7dfab2222a473284205cddf08a677726d786a0",
+    "1:0xa3840d235de294e55c5ba4a3c57942617c7e3c05",
+    "1:0xb1df01604095536cea66a9d06e67ed6f00684e58",
+    "1:0xbab04858c4ebbb226dd12b38639e59450820536f",
+    "1:0xd7df130531ef4fadf91fa16d96fa3c49358a7ad1",
+    "1:0xe9eb7da58f6b5ce5b0a6cfd778a2fa726203aad5",
+    "1:0xed5ddb58f3131274597ee59c98a073ce3c5d1cb9"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 14,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C06",
+   "chain": 1,
+   "addr": "0x0da0c3e52c977ed3cbc641ff02dd271c3ed55afe",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x8fd960f1b9d68bad2b97bd232fb75cc1f186b064",
+    "1:0xa1cf7f847ecd82459ce05a218eaa38a9d92e7b6b",
+    "1:0xd68f1a882f3f9ffddabd4d30c4f8dfca1f9e51ba",
+    "1:0xe4df0cdc9ef7e388ea906226010bbd1b9a6ffed9",
+    "1:0xfcf00b0fedbc8f2f35a3b8d4b858d5805f2bb05d"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C07",
+   "chain": 1,
+   "addr": "0x95b521b4f55a447db89f6a27f951713fc2035f3f",
+   "face_t": 5,
+   "face_n": 9,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x2c1444892059c28b87b27228359d07eac64cf07a",
+    "1:0x48e6dc201c91bc67018566682defd37924f7bde3",
+    "1:0x8aa493bcd7f989cad67dd3cb48a4c2e6b40fedb0",
+    "1:0x992ce4eec8288274f60880c7770dda265fcce610",
+    "1:0xb8dcad009e533066f12e408075e10e3a30f1f15a",
+    "1:0xb95fda03a90290bd5853c79796a768e37130d193",
+    "1:0xcb408b2c5e45e43df0f3b2d665873f805d435598",
+    "1:0xe61f7f15f91cdb58008caeaea46e2d3f2baff68c",
+    "1:0xf15f39f29b2c57ab77745e73fd92f33ada024791"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 9,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C08",
+   "chain": 1,
+   "addr": "0x4f2083f5fbede34c2714affb3105539775f7fe64",
+   "face_t": 1,
+   "face_n": 1,
+   "direct_non_eoa": [
+    [
+     "0x0bcc3da6ad796f59288c0961602675e88a2b406c",
+     "terminal_contract"
+    ]
+   ],
+   "term_eoas": [],
+   "term_contracts": [
+    "1:0x0bcc3da6ad796f59288c0961602675e88a2b406c"
+   ],
+   "eff_cost": 1,
+   "n_term_eoa": 0,
+   "n_term_contract": 1
+  },
+  {
+   "id": "C09",
+   "chain": 1,
+   "addr": "0x91c32893216de3ea0a55abb9851f581d4503d39b",
+   "face_t": 2,
+   "face_n": 4,
+   "direct_non_eoa": [
+    [
+     "0xfe89cc7abb2c4183683ab71653c4cdc9b02d44b7",
+     "terminal_contract"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x75d91395cd36f24f990bbde69993cb20b96ecfa6",
+    "1:0x7bd3ab8fa37d63c04a8d0bee3298088c0f366709",
+    "1:0x7d7e46bef5064cfae2ced5cc627141005d1cde76"
+   ],
+   "term_contracts": [
+    "1:0xfe89cc7abb2c4183683ab71653c4cdc9b02d44b7"
+   ],
+   "eff_cost": 2,
+   "n_term_eoa": 3,
+   "n_term_contract": 1
+  },
+  {
+   "id": "C10",
+   "chain": 1,
+   "addr": "0xa03be496e67ec29bc62f01a428683d7f9c204930",
+   "face_t": 4,
+   "face_n": 12,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x0d0a3561400c3fde5fdba3125423f63db3f15032",
+    "1:0x34872330f5d08c18dd0ef3cb4dd8908104f3763b",
+    "1:0x6648867ef1aae43a5d3bef774312815c4950a065",
+    "1:0x79063d9173c09887d536924e2f6eadbabac099f5",
+    "1:0xb1ca1fb6fd3f8f88190c6e4d3e4a40c0358ded19",
+    "1:0xc3792470cee7e0d42c2be8e9552bd651766c5178",
+    "1:0xc7d9e9d8fcc0060a21c8401c50483a8b2ccc8200",
+    "1:0xcf89198fb5f37c98516bc36c6111a431ff7457b2",
+    "1:0xd0e93cd8462a9abb41d3713e4376904420fd0ae0",
+    "1:0xd118ebd98c6445853ec03e036ec67a22a829ff03",
+    "1:0xdef4cb94150e7a7349d2650dcd974a236c0fa374",
+    "1:0xf6d3a588df6c4eee8f095cbccdbdaccccbf59a18"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 12,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C11",
+   "chain": 1,
+   "addr": "0xa1cb7762f40318ee0260f53e15de835ff001cb7e",
+   "face_t": 1,
+   "face_n": 1,
+   "direct_non_eoa": [
+    [
+     "0xca771eda0c70aa7d053ab1b25004559b918fe662",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x001dd59bac0bb79db82d22902e05cd3ccfd8ce95",
+    "1:0x04ce1ccf81ae660e23ca0c0823911df709b0e7fc",
+    "1:0x54b8b7ddf8453de6d53a59e91877a5ad1a01b5b8",
+    "1:0x5efd3e2e18696a44a4cb3f3ea5f637c3f3cccf0f",
+    "1:0xf10fe968d1856131fc6835ed7d7126eaf8b5a6b6"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C12",
+   "chain": 1,
+   "addr": "0xce52ab41c40575b072a18c9700091ccbe4a06710",
+   "face_t": 5,
+   "face_n": 9,
+   "direct_non_eoa": [
+    [
+     "0xb291232f480f41c75802c4a60f1d2ac03404afef",
+     "safe"
+    ],
+    [
+     "0x985f3290d7971a840152e46d00b5ceb60a56f235",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x1e3804357ed445251ffecbb6e40107bf03888885",
+    "1:0x2694b8a8490f10f98da6f83d18267eae9412cbf1",
+    "1:0x41948edf16a150e2da875b132d3e16d3d8e35f13",
+    "1:0x49ce85e1c55cb5b41b8da2db85826e3b63a47e00",
+    "1:0x4f96743057482a2e10253afdacda3fd9cf2c1dc9",
+    "1:0x606dc57cd166643760e049609bfd1d8a698d3bac",
+    "1:0x61c2dae896f93e5f0f10425914ce7868ee8a0e44",
+    "1:0x6f0a37801e9dc215aa70117553b5501e65feea0c",
+    "1:0x75c26ed4d9c5d331665766394d933e12f8597a55",
+    "1:0x766cabe25634ac0778a5a479b43990fa7a4102b7",
+    "1:0x76c82c2cb7c5db3b053a251f3281081c6ec40fdf",
+    "1:0x9ef7c9a17c5881d54a4694785637acd93e790403",
+    "1:0xa3103d0ed00d24795faa2d641acf6a320eed7396",
+    "1:0xba037e4746ff58c55dc8f27a328c428f258ddacb",
+    "1:0xbf113fa52454a94185b65e6f2e818b7f178f937a",
+    "1:0xcac616fffb687cbddd250b2ae6f672449462985c",
+    "1:0xda5ae43e179987a66b9831f92223567e1f38be7d"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 17,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C13",
+   "chain": 1,
+   "addr": "0x3b59c6d0034490093460787566dc5d6ce17f2f9c",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [
+    [
+     "0x3d0e30031b547737ffcf13c127350159a6c4ce17",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x10cd96549c0d7c43d4c017d32843ceca41cc1b4a",
+    "1:0x26c4b264f87622f3ef09fe5ad0e0ea081bcfdc0b",
+    "1:0x3d0e30031b547737ffcf13c127350159a6c4ce17",
+    "1:0xb8dcad009e533066f12e408075e10e3a30f1f15a",
+    "1:0xe063605ac63edfb2426f0cb83958b8989a57df6b"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C14",
+   "chain": 8453,
+   "addr": "0x18a390bd45bcc92652b9a91ad51aed7f1c1358f5",
+   "face_t": 2,
+   "face_n": 4,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "8453:0x680ff9bd827abe38212fc7d447fb8545eea47ff3",
+    "8453:0xb7eb90494b0312407afb40f2b5f203a038e9d1e8",
+    "8453:0xd8eb6d9b93b6cbb39abf62b719bbcccd2b16f56b",
+    "8453:0xf0be8f756389c2d22dd644cc9a3c979f568f3454"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 4,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C15",
+   "chain": 8453,
+   "addr": "0x56c1a4b54921dea9a344967a8693c7e661d72968",
+   "face_t": 4,
+   "face_n": 7,
+   "direct_non_eoa": [
+    [
+     "0xa2dcdd6e0b5e0d118e2fa8922552ac0fe26efe58",
+     "safe"
+    ],
+    [
+     "0xb291232f480f41c75802c4a60f1d2ac03404afef",
+     "safe"
+    ],
+    [
+     "0x4ab2bed1d667260db34244ba412817651c2dd52b",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "8453:0x3fa960f8355d00874d9c7e3350147f5e94859bc2",
+    "8453:0x41948edf16a150e2da875b132d3e16d3d8e35f13",
+    "8453:0x45d11217458aee68a4d976a8f17e2e24fc5898a1",
+    "8453:0x49ce85e1c55cb5b41b8da2db85826e3b63a47e00",
+    "8453:0x606dc57cd166643760e049609bfd1d8a698d3bac",
+    "8453:0x75c26ed4d9c5d331665766394d933e12f8597a55",
+    "8453:0x766cabe25634ac0778a5a479b43990fa7a4102b7",
+    "8453:0xb647055a9915bf9c8021a684e175a353525b9890",
+    "8453:0xba037e4746ff58c55dc8f27a328c428f258ddacb",
+    "8453:0xbf113fa52454a94185b65e6f2e818b7f178f937a",
+    "8453:0xc2674c1a1af0557e1d217ff4f13df44a637c7c13",
+    "8453:0xcac616fffb687cbddd250b2ae6f672449462985c",
+    "8453:0xd4af2e86a27f8f77b0556e081f97b215c9ca8f2e",
+    "8453:0xdc1a9ecc75aba95f7ff491909928596c7245cd45",
+    "8453:0xe6838d834674ec35edd53d485770baa10bdd6aae"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 15,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C16",
+   "chain": 8453,
+   "addr": "0x23ac4bf8ca7345ee533b12705af40f69060d9b5b",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "8453:0x59d5b4b00885fdafe27ff904ea85e72795e91e31",
+    "8453:0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7",
+    "8453:0x9777af8c6727d57f74f7d381ad47eb4a65f042ff",
+    "8453:0xadaa2f1db51c32ce96d332bd113fe1002c51939a",
+    "8453:0xe26a7d308853b5efe3c9b668e73946d6c9b3cb14"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C17",
+   "chain": 1,
+   "addr": "0xca771eda0c70aa7d053ab1b25004559b918fe662",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x001dd59bac0bb79db82d22902e05cd3ccfd8ce95",
+    "1:0x04ce1ccf81ae660e23ca0c0823911df709b0e7fc",
+    "1:0x54b8b7ddf8453de6d53a59e91877a5ad1a01b5b8",
+    "1:0x5efd3e2e18696a44a4cb3f3ea5f637c3f3cccf0f",
+    "1:0xf10fe968d1856131fc6835ed7d7126eaf8b5a6b6"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C18",
+   "chain": 1,
+   "addr": "0x7951c7ef839e26f63da87a42c9a87986507f1c07",
+   "face_t": 7,
+   "face_n": 12,
+   "direct_non_eoa": [
+    [
+     "0xebdf89dda0777418a1f115ddab22e4869d435817",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x037ce913090490655eb126e67510b9607793d60e",
+    "1:0x18b7ff0370456db6b7710714d9dcc25a0a3b3016",
+    "1:0x3b5df4ce0e3b168b6b8f62d177af5d296ad2d87a",
+    "1:0x52790b81fd484dd7842b02f1c89a8554d4cd2b59",
+    "1:0x5301baef230f27c5447fad1eed0282624decd0d5",
+    "1:0x5d8f770bdf7f822903dcb484f1d72fba5ae13eab",
+    "1:0x77a1f16281d1b6e48b75769c361843a45ceea3ed",
+    "1:0x951a4ad43ab5945efd04bda2cae1baf8fc4441d3",
+    "1:0xa98849bf7e8893e1c60e4b3d28eae6d86ce87557",
+    "1:0xb1a308e7f02798377b7acf685e997e3d774c5863",
+    "1:0xb5fa0f180fd7176dd8ccf803337c8fca7a6cd736",
+    "1:0xbe111f252051ef15989b3360629ebfbc3820ef46",
+    "1:0xd9eae58bd41496736cbe72976e46a3658521f208",
+    "1:0xe94b042ba458b7adfe976f85a8d38e0c88203f62",
+    "1:0xf53f6450c55f358d5ac72edcd689ebbfdcdbce30"
+   ],
+   "term_contracts": [],
+   "eff_cost": 7,
+   "n_term_eoa": 15,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C19",
+   "chain": 1,
+   "addr": "0x45e84e10e8e85c583c002a40007d10629ef80faf",
+   "face_t": 3,
+   "face_n": 4,
+   "direct_non_eoa": [
+    [
+     "0x7c2a118717acf3c821c584506fa5a080cfa6105c",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x0007001c4dcf37494e536bd8e3202e9c9fa16f9f",
+    "1:0x1d3ae2a50e11a29fd62728d051d0e0e0176e57a0",
+    "1:0x934ec00e427bad5610ef6333f7bd3b228b827522",
+    "1:0xd4af2e86a27f8f77b0556e081f97b215c9ca8f2e",
+    "1:0xf1410dc69926f5ffa40f8aa085ca05f81f6d7f15"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C20",
+   "chain": 1,
+   "addr": "0x10a19e7ee7d7f8a52822f6817de8ea18204f2e4f",
+   "face_t": 6,
+   "face_n": 11,
+   "direct_non_eoa": [
+    [
+     "0x0951ff0835302929d6c0162b3d2495a85e38ec3a",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x02e4de712d99f4b1b1e12aa3675d8b0a582caa5d",
+    "1:0x0951ff0835302929d6c0162b3d2495a85e38ec3a",
+    "1:0x11761c7b08287d9489cd84c04df6852f5c07107b",
+    "1:0x235f00a6e9416b114780f0b97afcb40f623f65b4",
+    "1:0x285b7eea81a5b66b62e7276a24c1e0f83f7409c1",
+    "1:0x6578183a203b41c419b93df9121b5e3b26561ac5",
+    "1:0x9be6ff2a1d5139eda96339e2644dc1f05d803600",
+    "1:0x9f7dfab2222a473284205cddf08a677726d786a0",
+    "1:0xa39a62304d8d43b35114ad7bd1258b0e50e139b3",
+    "1:0xac1aa53108712d7f38093a67d380ad54b562a650",
+    "1:0xf01cc7154e255d20489e091a5aea10bc136696a8"
+   ],
+   "term_contracts": [],
+   "eff_cost": 6,
+   "n_term_eoa": 11,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C21",
+   "chain": 1,
+   "addr": "0x0efccbb9e2c09ea29551879bd9da32362b32fc89",
+   "face_t": 5,
+   "face_n": 7,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x11e450c72c2258ec792d5f64a263ecb18e8c0f06",
+    "1:0x122afb4667c5f80e45721a42c7c81e9140c62fa4",
+    "1:0x7984ab7e6b51a50d970b74a437bc82156753b866",
+    "1:0xa574af018138bbc2bf065f68015687aa67388a2a",
+    "1:0xb7364fca20eec90f51b158c05199044ad362b675",
+    "1:0xbcc63e9c0a486d10cdb8617242507733fef1d792",
+    "1:0xf162d64cab37fd3335122024f23680af7cf067ad"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C22",
+   "chain": 1,
+   "addr": "0x99f4176ee457afedffcb1839c7ab7a030a5e4a92",
+   "face_t": 3,
+   "face_n": 3,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x3267fa6006965b3dfdc6bfe7e4357850fbf6b2d8",
+    "1:0x517de61037741392d394daa190320d63a9e30b7d",
+    "1:0xc1c33291f26aa83ba174e3b12da523183ba9f54a"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 3,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C23",
+   "chain": 1,
+   "addr": "0xa8541f948411b3f95d9e89e8d339a56a9ed3d00b",
+   "face_t": 2,
+   "face_n": 3,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x4b04dfced76025d82f93b094ba8834f9ae47a2b1",
+    "1:0x79d844a4e96dd0a64e52046556a6a06019ea330a",
+    "1:0xbbfb3a7787121ccd5a1c0e06afa942d50cf56daa"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 3,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C24",
+   "chain": 1,
+   "addr": "0x6cf34d8c190e9102129301ad13f4505ffe32b3c1",
+   "face_t": 2,
+   "face_n": 3,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x5999e3810ff0648cc464aa7583413e2692ab6226",
+    "1:0xbbfb3a7787121ccd5a1c0e06afa942d50cf56daa",
+    "1:0xfa8165754633a37cf9333e2b3bab2b7cd880b378"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 3,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C25",
+   "chain": 1,
+   "addr": "0x5a0aae59d09fccbddb6c6cceb07b7279367c3d2a",
+   "face_t": 2,
+   "face_n": 2,
+   "direct_non_eoa": [
+    [
+     "0x847b5c174615b1b7fdf770882256e2d3e95b9d92",
+     "safe"
+    ],
+    [
+     "0xc2819dc788505aac350142a7a707bf9d03e3bd03",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x0a8742365a7eb0a3698293ac54357b5ac04cefe6",
+    "1:0x3041ba32f451f5850c147805f5521ac206421623",
+    "1:0x3a53b4b081eb7cb00c46497b16ea22e65e4faa94",
+    "1:0x4a7322258c9e690e4cb8cea6e5251443e956e61e",
+    "1:0x4d014f3c5f33aa9cd1dc29ce29618d07ae666d15",
+    "1:0x5c1f9e9384ca9fe0499277f6a015a2ac0a317a81",
+    "1:0x6323ef2b80030f3fbc508bfc321fc71fdb95c865",
+    "1:0x652bc529e171847e2ffddcea13567643c84ccb5f",
+    "1:0x69acfe2096dfb8d5a041ef37693553c48d9bfd02",
+    "1:0x7ed8d9af9eaa194d1a75c67c1475579e42289e39",
+    "1:0xa2a58e31c03c59e34ab4d996d811da0c035bfdea",
+    "1:0xa564c83958f7f9fa5a255a540ef5e49445873104",
+    "1:0xbfa046b0bc5cea1596be62b8b3f79f9f41f1e0d9",
+    "1:0xc2db495f5a1f91172a361aafa6fde47c41de6df5",
+    "1:0xcbc7dceb857f0b25523618cca0a03c419a6d7ea6",
+    "1:0xd5b735b676a043a53946c3b6f6be28c1ece6ac90",
+    "1:0xd91530db01c60c6b3b824707d33fb0771ab85930",
+    "1:0xe61f12136ba47de67d15a1d59fe2f383ec5176ae",
+    "1:0xef9a98511939eee6ec69af62082e3f2ff606877c",
+    "1:0xf1efbdc2c0bdc4554e0f1639d7fe88cd870a4639"
+   ],
+   "term_contracts": [],
+   "eff_cost": 15,
+   "n_term_eoa": 20,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C26",
+   "chain": 1,
+   "addr": "0x245cc372c84b3645bf0ffe6538620b04a217988b",
+   "face_t": 4,
+   "face_n": 8,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x131bd1a2827cceb2945b2e3b91ee1bf736ccbf80",
+    "1:0x680ff9bd827abe38212fc7d447fb8545eea47ff3",
+    "1:0x746c8c5edb4f568f3d88e3db2adefe0dfe9a1c02",
+    "1:0x7f7500fe67f6992549376ed9c89360a236468508",
+    "1:0xb7eb90494b0312407afb40f2b5f203a038e9d1e8",
+    "1:0xcb4524b63f2c532ff52fcbbbcd3c137d32c1d966",
+    "1:0xd8eb6d9b93b6cbb39abf62b719bbcccd2b16f56b",
+    "1:0xf0be8f756389c2d22dd644cc9a3c979f568f3454"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 8,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C27",
+   "chain": 1,
+   "addr": "0xa8a6ff2606b24f61afa986381d8991dfcccd2d55",
+   "face_t": 2,
+   "face_n": 10,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x131bd1a2827cceb2945b2e3b91ee1bf736ccbf80",
+    "1:0x3524c03d39a13d51485419a17586286a6b617dd3",
+    "1:0x6216e2067457db699bef940b4e1ec6316b68da20",
+    "1:0x680ff9bd827abe38212fc7d447fb8545eea47ff3",
+    "1:0x8d34ea6fb1ed6b60f94ac6cd01dd1181ef12290e",
+    "1:0xa0736f14e558044dc17fdc6edb936b78ca07349e",
+    "1:0xa81636aace97783aac45764b873793be081da592",
+    "1:0xcb4524b63f2c532ff52fcbbbcd3c137d32c1d966",
+    "1:0xda9bea3719cf644a92729001d36ebccd594eafa7",
+    "1:0xe0d5fdde79d8191f5c9d5e657acad0e83342fa6b"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 10,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C28",
+   "chain": 1,
+   "addr": "0x931896a8a9313f622a2afca76d1471b97955e551",
+   "face_t": 2,
+   "face_n": 4,
+   "direct_non_eoa": [
+    [
+     "0x393bc37ea5493233d2bdc68fd59dd97ee01b18cf",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x00de4b13153673bcae2616b67bf822500d325fc3",
+    "1:0x0edeea07fb4e700a2a502fdb43414bde3c75f8ee",
+    "1:0x393bc37ea5493233d2bdc68fd59dd97ee01b18cf",
+    "1:0xddf369c3bf18b1b12ea295d597b943b955ef4671"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 4,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C29",
+   "chain": 1,
+   "addr": "0xd4567069c5a1c1fc8261d8ff5c0b1d98f069cf47",
+   "face_t": 4,
+   "face_n": 7,
+   "direct_non_eoa": [
+    [
+     "0x521aacb43d89e1b8ffd64d9ef76b0a1074dedaf8",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x01cf9fd2efa5fdf178bd635c3e2adf25b2052712",
+    "1:0x17da42d4b6a875bff44d5c89e13e08c38e7ac36d",
+    "1:0x41105a64a7ae18bd6c31363ef5fd99dd574f7874",
+    "1:0x521aacb43d89e1b8ffd64d9ef76b0a1074dedaf8",
+    "1:0x7686d6719f042949a2e90dfb396a693ad61fa4a2",
+    "1:0xcf7c21ded40f2df85a564207a89b3379780d9ce3",
+    "1:0xe6edfa92e4ffad770abaeb1222f9660d96de9275"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C30",
+   "chain": 8453,
+   "addr": "0xc40dcfb13651e64c8551007aa57f9260827b6462",
+   "face_t": 6,
+   "face_n": 11,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "8453:0x02e4de712d99f4b1b1e12aa3675d8b0a582caa5d",
+    "8453:0x0951ff0835302929d6c0162b3d2495a85e38ec3a",
+    "8453:0x11761c7b08287d9489cd84c04df6852f5c07107b",
+    "8453:0x235f00a6e9416b114780f0b97afcb40f623f65b4",
+    "8453:0x285b7eea81a5b66b62e7276a24c1e0f83f7409c1",
+    "8453:0x6578183a203b41c419b93df9121b5e3b26561ac5",
+    "8453:0x9be6ff2a1d5139eda96339e2644dc1f05d803600",
+    "8453:0x9f7dfab2222a473284205cddf08a677726d786a0",
+    "8453:0xa39a62304d8d43b35114ad7bd1258b0e50e139b3",
+    "8453:0xac1aa53108712d7f38093a67d380ad54b562a650",
+    "8453:0xf01cc7154e255d20489e091a5aea10bc136696a8"
+   ],
+   "term_contracts": [],
+   "eff_cost": 6,
+   "n_term_eoa": 11,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C32",
+   "chain": 8453,
+   "addr": "0x6ffaca7c3b38ec2d631d86e15f328ee6ef6c6226",
+   "face_t": 3,
+   "face_n": 6,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "8453:0x00099399050fe9c90a15e26d108dc096bd55329f",
+    "8453:0x010da5ff62b6e45f89fa7b2d8ced5a8b5754ec1b",
+    "8453:0x037465bf6a4a8d7f552ae18046478c6a727178f3",
+    "8453:0x982f264ce97365864181df65df4931c593a515ad",
+    "8453:0xc51caf7ab90cf6b5cc03b81a37235054fa2d0000",
+    "8453:0xe1b019f6a0423d29ea9d8f6f5f385bf5010cccce"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 6,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C33",
+   "chain": 8453,
+   "addr": "0xa8a6ff2606b24f61afa986381d8991dfcccd2d55",
+   "face_t": 2,
+   "face_n": 7,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "8453:0x3560f3b6de0e2282f83e44a11cbd81cf22326489",
+    "8453:0x6216e2067457db699bef940b4e1ec6316b68da20",
+    "8453:0x680ff9bd827abe38212fc7d447fb8545eea47ff3",
+    "8453:0xa0736f14e558044dc17fdc6edb936b78ca07349e",
+    "8453:0xa81636aace97783aac45764b873793be081da592",
+    "8453:0xcb4524b63f2c532ff52fcbbbcd3c137d32c1d966",
+    "8453:0xda9bea3719cf644a92729001d36ebccd594eafa7"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C34",
+   "chain": 1,
+   "addr": "0x0a0e559bc3b0950a7e448f0d4894db195b9cf8dd",
+   "face_t": 5,
+   "face_n": 9,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x005398827d00c2951ffb52bd91164ef402bcf105",
+    "1:0x21c1e5be991bf1544ca9759a601f66dc60083f7d",
+    "1:0x2e8c25a6f7f7f34666b998813abf97d8b617f111",
+    "1:0x32e5cb1a68761a0cff88d4baa21e398422b5166e",
+    "1:0x394e6ef80c6f4ad14a891a3987d8bd1387afa0b1",
+    "1:0x5571a6fef340a9d26f1428684b9e893ea84b46ac",
+    "1:0x86bd534a95fb2cc36d526ba149464c4477315c32",
+    "1:0x9a86713145f38cd688969c0ecc87b314b23254b2",
+    "1:0xc04f9610694a9e07e0d6a361bec53abeadf9cf9e"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 9,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C35",
+   "chain": 1,
+   "addr": "0x827e86072b06674a077f592a531dce4590adecdb",
+   "face_t": 3,
+   "face_n": 8,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x1710932cf538f38e7bcfc30aaae389b24dd004f6",
+    "1:0x1936552b58be97ffd9c7c1dd28e675b7b022f16d",
+    "1:0x44e6e4152a60d594c175bfed42e68ad62ffb5871",
+    "1:0x4c23e86a9d8506a43046c15be1b7fa0b6f3427de",
+    "1:0x5868aaa8d66023137365adae9634a9d8834d488d",
+    "1:0x7307bf07641a794fdbc2391d0983a7f1cfa36e4b",
+    "1:0xd824031d4a115590e6ff26e4e23fc346ab4cb2db",
+    "1:0xfb3e98b5d59505ceb259e9874b4553fd27fcce3c"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 8,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C36",
+   "chain": 1,
+   "addr": "0xe8c9c99ecad0686a14a00d8521c572281e938008",
+   "face_t": 1,
+   "face_n": 1,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x295df6b70f4ed2be704bd802a4d805fe700bd7e9"
+   ],
+   "term_contracts": [],
+   "eff_cost": 1,
+   "n_term_eoa": 1,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C37",
+   "chain": 1,
+   "addr": "0x9e396de3312d373b87f9bd8763fb48184b42aac0",
+   "face_t": 1,
+   "face_n": 1,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x992592e073aa9b98daed79ee05c4af832e1d0abe"
+   ],
+   "term_contracts": [],
+   "eff_cost": 1,
+   "n_term_eoa": 1,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C38",
+   "chain": 1,
+   "addr": "0xc684c6587712e5e7bdf9fd64415f23bd2b05faec",
+   "face_t": 4,
+   "face_n": 7,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x1d8e0b8f4ced9262c9ac0c0870bf8b45d74ad9d9",
+    "1:0x1f6da8198fe51236e279009b325f107ddce4d2b6",
+    "1:0x59520256bfd073d131da8c8f58c4eef979bc64c7",
+    "1:0x61e532dd50eea5cd3f7148753a399df71e70cd0a",
+    "1:0x6c8038257c618fd7d25269fc97c04de8a5b2b843",
+    "1:0xa3a845fcde05ea884ea033b150300f0f8bdfa01d",
+    "1:0xd0644e17c6ad2b34932cb6d8dc6026000da5ff2e"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C39",
+   "chain": 1,
+   "addr": "0xb423e0f6e7430fa29500c5cc9bd83d28c8bd8978",
+   "face_t": 2,
+   "face_n": 6,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x3ac9a6f7b4000a4f721c4f684540e170d7a1046f",
+    "1:0x4311107dbef39592386ccbc397ff370b68aa3418",
+    "1:0x6f483546e44097bdd3308f5740aeda192029fb2e",
+    "1:0xc742a3cf80e2dbb05039081c00026aafc01f0edd",
+    "1:0xcb77ca5e517338cdd59a1eebb22e0401b8e06992",
+    "1:0xec8fdf488806dfa8f88cb52e0e5833700f25a245"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 6,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C40",
+   "chain": 1,
+   "addr": "0x847b5c174615b1b7fdf770882256e2d3e95b9d92",
+   "face_t": 5,
+   "face_n": 7,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x3041ba32f451f5850c147805f5521ac206421623",
+    "1:0x4d014f3c5f33aa9cd1dc29ce29618d07ae666d15",
+    "1:0x69acfe2096dfb8d5a041ef37693553c48d9bfd02",
+    "1:0xa2a58e31c03c59e34ab4d996d811da0c035bfdea",
+    "1:0xa564c83958f7f9fa5a255a540ef5e49445873104",
+    "1:0xc2db495f5a1f91172a361aafa6fde47c41de6df5",
+    "1:0xf1efbdc2c0bdc4554e0f1639d7fe88cd870a4639"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C41",
+   "chain": 1,
+   "addr": "0xc2819dc788505aac350142a7a707bf9d03e3bd03",
+   "face_t": 10,
+   "face_n": 13,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x0a8742365a7eb0a3698293ac54357b5ac04cefe6",
+    "1:0x3a53b4b081eb7cb00c46497b16ea22e65e4faa94",
+    "1:0x4a7322258c9e690e4cb8cea6e5251443e956e61e",
+    "1:0x5c1f9e9384ca9fe0499277f6a015a2ac0a317a81",
+    "1:0x6323ef2b80030f3fbc508bfc321fc71fdb95c865",
+    "1:0x652bc529e171847e2ffddcea13567643c84ccb5f",
+    "1:0x7ed8d9af9eaa194d1a75c67c1475579e42289e39",
+    "1:0xbfa046b0bc5cea1596be62b8b3f79f9f41f1e0d9",
+    "1:0xcbc7dceb857f0b25523618cca0a03c419a6d7ea6",
+    "1:0xd5b735b676a043a53946c3b6f6be28c1ece6ac90",
+    "1:0xd91530db01c60c6b3b824707d33fb0771ab85930",
+    "1:0xe61f12136ba47de67d15a1d59fe2f383ec5176ae",
+    "1:0xef9a98511939eee6ec69af62082e3f2ff606877c"
+   ],
+   "term_contracts": [],
+   "eff_cost": 10,
+   "n_term_eoa": 13,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C42",
+   "chain": 1,
+   "addr": "0x467947ee34af926cf1dcac093870f613c96b1e0c",
+   "face_t": 5,
+   "face_n": 9,
+   "direct_non_eoa": [
+    [
+     "0xc6f3aac21d8282f166938a8b30a9ec62de30accc",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x2b47c57a4c9fc1649b43500f4c0cda6cf29be278",
+    "1:0x4046b37ffc36b0c723d7fc64e0c763b698d81934",
+    "1:0x7a1057e6e9093da9c1d4c1d049609b6889fc4c67",
+    "1:0x87d47a0c57e287a19ba1040101b2e9877edea64a",
+    "1:0xaac0aa431c237c2c0b5f041c8e59b3f1a43ac78f",
+    "1:0xaf17517acd484429fc0da2312fd1f42039592cd0",
+    "1:0xbd0a74e51729a4d0b92742e67183c4cbc97bca92",
+    "1:0xc6f3aac21d8282f166938a8b30a9ec62de30accc",
+    "1:0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 9,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C43",
+   "chain": 1,
+   "addr": "0x6d447e544d01a59cb0774763bf15526574cfffed",
+   "face_t": 5,
+   "face_n": 9,
+   "direct_non_eoa": [
+    [
+     "0xc6f3aac21d8282f166938a8b30a9ec62de30accc",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x2b47c57a4c9fc1649b43500f4c0cda6cf29be278",
+    "1:0x4046b37ffc36b0c723d7fc64e0c763b698d81934",
+    "1:0x7a1057e6e9093da9c1d4c1d049609b6889fc4c67",
+    "1:0x87d47a0c57e287a19ba1040101b2e9877edea64a",
+    "1:0xaac0aa431c237c2c0b5f041c8e59b3f1a43ac78f",
+    "1:0xaf17517acd484429fc0da2312fd1f42039592cd0",
+    "1:0xbd0a74e51729a4d0b92742e67183c4cbc97bca92",
+    "1:0xc6f3aac21d8282f166938a8b30a9ec62de30accc",
+    "1:0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195"
+   ],
+   "term_contracts": [],
+   "eff_cost": 5,
+   "n_term_eoa": 9,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C44",
+   "chain": 1,
+   "addr": "0xfeb4acf3df3cdea7399794d0869ef76a6efaff52",
+   "face_t": 6,
+   "face_n": 9,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x2b888954421b424c5d3d9ce9bb67c9bd47537d12",
+    "1:0x383965940c950008a4b67bfaa477fdf6ac91a7f7",
+    "1:0x5db9926c93085a92f14a85dabf6ff27b07362cae",
+    "1:0x700f1a984c962b447ccdb95c4c2d8074c65098a3",
+    "1:0x70af5a3368606c6557d2b3ce2eec8796b914eaa3",
+    "1:0x962228a90eac69238c7d1f216d80037e61ea9255",
+    "1:0xea6c0837fef621e77329f85820f503ca09f2b3a9",
+    "1:0xf5d3dbda5f41a0e26d71b948e29522398e71cfae",
+    "1:0xfe45baf0f18c207152a807c1b05926583cfe2e4b"
+   ],
+   "term_contracts": [],
+   "eff_cost": 6,
+   "n_term_eoa": 9,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C45",
+   "chain": 1,
+   "addr": "0xa3c5a1e09150b75ff251c1a7815a07182c3de2fb",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x4d1b56274c01481c0312fca332016d83512beee3",
+    "1:0xaac0aa431c237c2c0b5f041c8e59b3f1a43ac78f",
+    "1:0xade9e51c9e23d64e538a7a38656b78ab6bcc349e",
+    "1:0xbd0a74e51729a4d0b92742e67183c4cbc97bca92",
+    "1:0xf7bd34dd44b92fb2f9c3d2e31aaad06570a853a6"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C46",
+   "chain": 1,
+   "addr": "0x461854d84ee845f905e0ecf6c288ddeeb4a9533f",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x02088a44674ece0a5cd03ed032ffaf4a09235fe5",
+    "1:0x10d6ce86113d00ccf071d02c5289e420a14c963f",
+    "1:0x9229c290f60f303884073f28eb8e81f9b82506d5",
+    "1:0xae4aba6838d4622af1ad024eb351ea4d4fde22b3",
+    "1:0xc5280e368648b0e192b355c7d8330593ba7af700"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C47",
+   "chain": 1,
+   "addr": "0xbe1685c81aa44ff9fb319dd389addd9374383e90",
+   "face_t": 3,
+   "face_n": 6,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x1bb548a5f9237f0efcb6919bbb698bc53a7bd3b8",
+    "1:0x27ff193a6a1574a611e21c39fda636fa1d61ba30",
+    "1:0x3a06e90e9862fbc548199c134edbc72b912cb6c6",
+    "1:0x5b3523984cbb75dcd0161b157421fdacb49b9cd5",
+    "1:0xf0956ecc39ec6efc0ba1f4cb41a1342c3c0fd6da",
+    "1:0xfee49e47730bd20dfbd3fcf238ece622f8c4599c"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 6,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C48",
+   "chain": 1,
+   "addr": "0xfea47018d632a77ba579846c840d5706705dc598",
+   "face_t": 9,
+   "face_n": 13,
+   "direct_non_eoa": [
+    [
+     "0x7f68e9c17d22005688b8e6968fce31e32b4b03d1",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x17919fac7024d5b770322e5cb81607d247654116",
+    "1:0x33e816008e7bc7798a73d0eaa640cc24f34d1626",
+    "1:0x34c37613e1680efd9e203c979658e1d058b4b2bc",
+    "1:0x5e6a3ba74af86211893e5daf0efdc92fdc52d3b5",
+    "1:0x65c4799061c0d1e3e87addb65b02e92a558f842f",
+    "1:0x6a662c5ddce0b76bd081b8a4ec3a4f8a671b0b1f",
+    "1:0x72ff26d9517324eefa89a48b75c5df41132c4f54",
+    "1:0x8ffcf07a59631f0578f3e84b51c48cf0deadcd95",
+    "1:0x97b4a6e0471a7c5906ff1cc2a5970ed569b04815",
+    "1:0xaf4d94cd299211de542530399290877e2c85f061",
+    "1:0xe37756beddc89e94a8d557fd5b95a4d2a57e9d60",
+    "1:0xe8f09a9d42aea0a3b393ad06f25cf512ea51707e",
+    "1:0xed732deb32034e603beeeda84605dabb8933594b"
+   ],
+   "term_contracts": [],
+   "eff_cost": 9,
+   "n_term_eoa": 13,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C49",
+   "chain": 1,
+   "addr": "0x5050389572f2d220ad927ccbea0d406831012390",
+   "face_t": 1,
+   "face_n": 7,
+   "direct_non_eoa": [
+    [
+     "0xfd636e8eb3839ce82a58936b795043da7db0c734",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x2e158da11961426e2a1cc9e79f40244486b6845c",
+    "1:0x347660a632b0aac5b70dcd5e6c3444a7c933a137",
+    "1:0x45dcd05251f3327eccd4766a9264dbdaab3a4065",
+    "1:0x47190787e49bf1832e5333180b73d99e7d1a331a",
+    "1:0x55b067375146e015677f739cbbd04104d46744e8",
+    "1:0x57af860e3a1c16641cddda92898266d2df7dfa71",
+    "1:0x5ccf59b92bb50377ce8af5fed188b400b868d060",
+    "1:0x7474e1d80e844e6edb430841deef702a6b747863",
+    "1:0x9b2c61521af4ab9f4be25297838f72a56462b578",
+    "1:0xa75600b7914f78486b7d15e962a5247444a78445",
+    "1:0xa9f99347795212d054e8b41314c71d53faed3d28",
+    "1:0xd757d6a02cd5af9aef163d7eb8034f75ac22b553",
+    "1:0xde64aa8f395c47c745969b96fbe295a252fe3370",
+    "1:0xe2eb80c72fa12ba50b3bd6545709dc153d5b26d2"
+   ],
+   "term_contracts": [],
+   "eff_cost": 1,
+   "n_term_eoa": 14,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C50",
+   "chain": 1,
+   "addr": "0x60224984338dede521c56dee7a09e446a5a163f4",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x1232b96b837f2a9522b8f1ddef160f2f64b25d7a",
+    "1:0x8ba4a5f18227deb73952a39e153ca16a47d5c38c",
+    "1:0xa7cec4411b43046cbf4e7d9dbcdc367ea69cb842",
+    "1:0xe38d978e500242e5e6df46be5dc1bd47cb06555f",
+    "1:0xe8027e847caab7ff0e1c5b865d0aa48f0f3d1ed4"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C51",
+   "chain": 1,
+   "addr": "0xebccf1ce13f63c6b98811f03964f51fc43cef851",
+   "face_t": 3,
+   "face_n": 5,
+   "direct_non_eoa": [
+    [
+     "0x3d0e30031b547737ffcf13c127350159a6c4ce17",
+     "delegated_eoa"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x10cd96549c0d7c43d4c017d32843ceca41cc1b4a",
+    "1:0x26c4b264f87622f3ef09fe5ad0e0ea081bcfdc0b",
+    "1:0x3d0e30031b547737ffcf13c127350159a6c4ce17",
+    "1:0xb8dcad009e533066f12e408075e10e3a30f1f15a",
+    "1:0xe063605ac63edfb2426f0cb83958b8989a57df6b"
+   ],
+   "term_contracts": [],
+   "eff_cost": 3,
+   "n_term_eoa": 5,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C52",
+   "chain": 1,
+   "addr": "0xf06e95ef589d9c38af242a8aaee8375f14023f85",
+   "face_t": 9,
+   "face_n": 12,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x0275b3d54a5ddbf8205a75984796efe8b7357bae",
+    "1:0x09bdaf6be43cd6ff378e9cc785cd7a667b64668d",
+    "1:0x0cd9e52891a0a48d45b0c61a31086be8361ef157",
+    "1:0x33ddb82e68940f0e4c1050885bce8faf5ddd1b93",
+    "1:0x475816ca2a31d601b4e336f5c2418a67978abf09",
+    "1:0x875573b973f7e9ca54eb34a59180c70ee1128208",
+    "1:0x882c6fcb3d358b9d70b97c6999159cea64168b6f",
+    "1:0x913af9a61d1a59aa5d21ce9bbf7fd44ed61db4ce",
+    "1:0xbbd2e01efb88ce00f8f5b6b9a696966070089392",
+    "1:0xe2e9d5b97d8c0457b1cf80bc93802bce4df03e33",
+    "1:0xeeb8886c48490355d6473901e2c1ea03f9cc8398",
+    "1:0xeeffd9041f8c4411c3ad90310e61add65e0b7c1e"
+   ],
+   "term_contracts": [],
+   "eff_cost": 9,
+   "n_term_eoa": 12,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C53",
+   "chain": 1,
+   "addr": "0x6c565af34f15de064b56afedf7b0f59c15bb20fe",
+   "face_t": 2,
+   "face_n": 3,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x22a394675fad699ca38fed55258cd2dc4357c4b3",
+    "1:0xac69b72672abb00ab51837f74a4f28b45296b09e",
+    "1:0xfdcc80c42881c045a75651d5d09bc3bb4f86f538"
+   ],
+   "term_contracts": [],
+   "eff_cost": 2,
+   "n_term_eoa": 3,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C54",
+   "chain": 1,
+   "addr": "0xb867ea3bbc909954d737019fef5ab25dfdb38cb9",
+   "face_t": 4,
+   "face_n": 7,
+   "direct_non_eoa": [],
+   "term_eoas": [
+    "1:0x4bdf7a0473b747a51a7e98ad173b65055d14bf88",
+    "1:0x5f42036356c36988c39f9cab36044e48db8192e5",
+    "1:0x6103b85fa171720b9f5a7805b874aa8b1576abdd",
+    "1:0x68defbffffe6e05e58a01eb2a12def7151c83be2",
+    "1:0x9a988480bd6bfdcf94961af34a91db751dee895c",
+    "1:0xa3fafa76982447a5d36f2822e5a10bc4bb476fcd",
+    "1:0xfaa0967947243a96f949e9d021dd8c603098721b"
+   ],
+   "term_contracts": [],
+   "eff_cost": 4,
+   "n_term_eoa": 7,
+   "n_term_contract": 0
+  },
+  {
+   "id": "C55",
+   "chain": 1,
+   "addr": "0xcba28b38103307ec8da98377fff9816c164f9afa",
+   "face_t": 6,
+   "face_n": 10,
+   "direct_non_eoa": [
+    [
+     "0xad0e1b385a6e2d5aa4c72f37dcdd4dafd63ced8f",
+     "safe"
+    ]
+   ],
+   "term_eoas": [
+    "1:0x13ca8756e9470b71b8e998352c8741706217f963",
+    "1:0x264c86dbbd2e4165fbbf0c35b0ddf0e00aec6b31",
+    "1:0x30e7c016fc702cde9a50720a469d418490b7b652",
+    "1:0x4c4eec8acab0ce65076b82d84fca263fe41ba35f",
+    "1:0x69fcefde2b48503d675181448b3d4272128bca9c",
+    "1:0x84d3e4ee550dd5f99e76a548ac59a6be1c8dcf79",
+    "1:0x8f02b4a44eacd9b8ee7739aa0ba58833dd45d002",
+    "1:0xc100c251bdd297a66795112f04356e6ba5f89d80",
+    "1:0xcf263cee139763114faafc5f52865135412f50ec",
+    "1:0xd757d6a02cd5af9aef163d7eb8034f75ac22b553",
+    "1:0xe0aeb6811d33df42a09066857cdafca16b506086"
+   ],
+   "term_contracts": [],
+   "eff_cost": 6,
+   "n_term_eoa": 11,
+   "n_term_contract": 0
+  }
+ ],
+ "reuse": {
+  "8453:0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4": [
+   "C02",
+   "C03"
+  ],
+  "1:0x9f7dfab2222a473284205cddf08a677726d786a0": [
+   "C05",
+   "C20"
+  ],
+  "1:0xb8dcad009e533066f12e408075e10e3a30f1f15a": [
+   "C07",
+   "C13",
+   "C51"
+  ],
+  "1:0x001dd59bac0bb79db82d22902e05cd3ccfd8ce95": [
+   "C11",
+   "C17"
+  ],
+  "1:0x04ce1ccf81ae660e23ca0c0823911df709b0e7fc": [
+   "C11",
+   "C17"
+  ],
+  "1:0x54b8b7ddf8453de6d53a59e91877a5ad1a01b5b8": [
+   "C11",
+   "C17"
+  ],
+  "1:0x5efd3e2e18696a44a4cb3f3ea5f637c3f3cccf0f": [
+   "C11",
+   "C17"
+  ],
+  "1:0xf10fe968d1856131fc6835ed7d7126eaf8b5a6b6": [
+   "C11",
+   "C17"
+  ],
+  "1:0x10cd96549c0d7c43d4c017d32843ceca41cc1b4a": [
+   "C13",
+   "C51"
+  ],
+  "1:0x26c4b264f87622f3ef09fe5ad0e0ea081bcfdc0b": [
+   "C13",
+   "C51"
+  ],
+  "1:0x3d0e30031b547737ffcf13c127350159a6c4ce17": [
+   "C13",
+   "C51"
+  ],
+  "1:0xe063605ac63edfb2426f0cb83958b8989a57df6b": [
+   "C13",
+   "C51"
+  ],
+  "8453:0x680ff9bd827abe38212fc7d447fb8545eea47ff3": [
+   "C14",
+   "C33"
+  ],
+  "1:0xbbfb3a7787121ccd5a1c0e06afa942d50cf56daa": [
+   "C23",
+   "C24"
+  ],
+  "1:0x0a8742365a7eb0a3698293ac54357b5ac04cefe6": [
+   "C25",
+   "C41"
+  ],
+  "1:0x3041ba32f451f5850c147805f5521ac206421623": [
+   "C25",
+   "C40"
+  ],
+  "1:0x3a53b4b081eb7cb00c46497b16ea22e65e4faa94": [
+   "C25",
+   "C41"
+  ],
+  "1:0x4a7322258c9e690e4cb8cea6e5251443e956e61e": [
+   "C25",
+   "C41"
+  ],
+  "1:0x4d014f3c5f33aa9cd1dc29ce29618d07ae666d15": [
+   "C25",
+   "C40"
+  ],
+  "1:0x5c1f9e9384ca9fe0499277f6a015a2ac0a317a81": [
+   "C25",
+   "C41"
+  ],
+  "1:0x6323ef2b80030f3fbc508bfc321fc71fdb95c865": [
+   "C25",
+   "C41"
+  ],
+  "1:0x652bc529e171847e2ffddcea13567643c84ccb5f": [
+   "C25",
+   "C41"
+  ],
+  "1:0x69acfe2096dfb8d5a041ef37693553c48d9bfd02": [
+   "C25",
+   "C40"
+  ],
+  "1:0x7ed8d9af9eaa194d1a75c67c1475579e42289e39": [
+   "C25",
+   "C41"
+  ],
+  "1:0xa2a58e31c03c59e34ab4d996d811da0c035bfdea": [
+   "C25",
+   "C40"
+  ],
+  "1:0xa564c83958f7f9fa5a255a540ef5e49445873104": [
+   "C25",
+   "C40"
+  ],
+  "1:0xbfa046b0bc5cea1596be62b8b3f79f9f41f1e0d9": [
+   "C25",
+   "C41"
+  ],
+  "1:0xc2db495f5a1f91172a361aafa6fde47c41de6df5": [
+   "C25",
+   "C40"
+  ],
+  "1:0xcbc7dceb857f0b25523618cca0a03c419a6d7ea6": [
+   "C25",
+   "C41"
+  ],
+  "1:0xd5b735b676a043a53946c3b6f6be28c1ece6ac90": [
+   "C25",
+   "C41"
+  ],
+  "1:0xd91530db01c60c6b3b824707d33fb0771ab85930": [
+   "C25",
+   "C41"
+  ],
+  "1:0xe61f12136ba47de67d15a1d59fe2f383ec5176ae": [
+   "C25",
+   "C41"
+  ],
+  "1:0xef9a98511939eee6ec69af62082e3f2ff606877c": [
+   "C25",
+   "C41"
+  ],
+  "1:0xf1efbdc2c0bdc4554e0f1639d7fe88cd870a4639": [
+   "C25",
+   "C40"
+  ],
+  "1:0x131bd1a2827cceb2945b2e3b91ee1bf736ccbf80": [
+   "C26",
+   "C27"
+  ],
+  "1:0x680ff9bd827abe38212fc7d447fb8545eea47ff3": [
+   "C26",
+   "C27"
+  ],
+  "1:0xcb4524b63f2c532ff52fcbbbcd3c137d32c1d966": [
+   "C26",
+   "C27"
+  ],
+  "1:0x2b47c57a4c9fc1649b43500f4c0cda6cf29be278": [
+   "C42",
+   "C43"
+  ],
+  "1:0x4046b37ffc36b0c723d7fc64e0c763b698d81934": [
+   "C42",
+   "C43"
+  ],
+  "1:0x7a1057e6e9093da9c1d4c1d049609b6889fc4c67": [
+   "C42",
+   "C43"
+  ],
+  "1:0x87d47a0c57e287a19ba1040101b2e9877edea64a": [
+   "C42",
+   "C43"
+  ],
+  "1:0xaac0aa431c237c2c0b5f041c8e59b3f1a43ac78f": [
+   "C42",
+   "C43",
+   "C45"
+  ],
+  "1:0xaf17517acd484429fc0da2312fd1f42039592cd0": [
+   "C42",
+   "C43"
+  ],
+  "1:0xbd0a74e51729a4d0b92742e67183c4cbc97bca92": [
+   "C42",
+   "C43",
+   "C45"
+  ],
+  "1:0xc6f3aac21d8282f166938a8b30a9ec62de30accc": [
+   "C42",
+   "C43"
+  ],
+  "1:0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195": [
+   "C42",
+   "C43"
+  ],
+  "1:0xd757d6a02cd5af9aef163d7eb8034f75ac22b553": [
+   "C49",
+   "C55"
+  ]
+ }
+}

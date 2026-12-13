@@ -1,0 +1,801 @@
+{
+  "workstream": "B \u2014 Build the Grid (S-3: mastercopy x fallback-handler)",
+  "date": "2026-12-12",
+  "status": "DERIVED (computed grid \u2014 cell populations measured from S-1 + S-2 evidence)",
+  "sources": [
+    "hidden_files/test-wave2-2026-12-12/lane1_results.json (key 'safes': mastercopy + handler per Safe)",
+    "hidden_files/syzygy-census-2026-12-12/graph.json (universe ids, R5_mastercopy components, R5_version, headline totals)",
+    "hidden_files/singularity-repository/REGISTRY.md S-1/S-2/S-10 + syzygy findings.md + lane5/lane5b (version labels)"
+  ],
+  "universe": {
+    "eligible_safes": 54,
+    "ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55"
+    ],
+    "note": "C31 excluded upstream (CERT_NON_SAFE / not a deployed Safe) \u2014 not in the 54."
+  },
+  "registry_totals_reproduced": {
+    "universe_size_54": true,
+    "distinct_mastercopies_5": true,
+    "top_singleton_0xd9db_x34": true,
+    "v1.3.0_family_42": true,
+    "handler_distribution_31_9_5_5_3_plus_zero": true,
+    "zero_handler_is_C39": true,
+    "all_other_safes_nonzero": true,
+    "graph_universe_ids_match": true,
+    "graph_R5_components_match_lane_groups": true,
+    "graph_R5_version_largest_42": true,
+    "graph_headline_totals": true
+  },
+  "rows_mastercopies": [
+    {
+      "address": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "population": 34,
+      "blast_radius_mastercopy_alone": 34,
+      "share_pct": 63.0,
+      "members": [
+        "C05",
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C17",
+        "C18",
+        "C19",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "C29",
+        "C38",
+        "C39",
+        "C41",
+        "C42",
+        "C44",
+        "C45",
+        "C47",
+        "C48",
+        "C49",
+        "C50",
+        "C51",
+        "C52",
+        "C54",
+        "C55"
+      ]
+    },
+    {
+      "address": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "population": 8,
+      "blast_radius_mastercopy_alone": 8,
+      "share_pct": 14.8,
+      "members": [
+        "C02",
+        "C03",
+        "C04",
+        "C14",
+        "C15",
+        "C30",
+        "C32",
+        "C43"
+      ]
+    },
+    {
+      "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "population": 8,
+      "blast_radius_mastercopy_alone": 8,
+      "share_pct": 14.8,
+      "members": [
+        "C07",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C40",
+        "C46",
+        "C53"
+      ]
+    },
+    {
+      "address": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "label": "Safe v1.4.1 \u2014 Base singleton",
+      "population": 2,
+      "blast_radius_mastercopy_alone": 2,
+      "share_pct": 3.7,
+      "members": [
+        "C16",
+        "C33"
+      ]
+    },
+    {
+      "address": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "population": 2,
+      "blast_radius_mastercopy_alone": 2,
+      "share_pct": 3.7,
+      "members": [
+        "C01",
+        "C20"
+      ]
+    }
+  ],
+  "columns_handlers": [
+    {
+      "address": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "label": "Handler H1",
+      "population": 31,
+      "blast_radius_handler_alone": 31,
+      "share_pct": 57.4,
+      "members": [
+        "C05",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C17",
+        "C18",
+        "C19",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C29",
+        "C30",
+        "C33",
+        "C38",
+        "C41",
+        "C42",
+        "C43",
+        "C44",
+        "C45",
+        "C47",
+        "C48",
+        "C49",
+        "C50",
+        "C51",
+        "C52",
+        "C54",
+        "C55"
+      ]
+    },
+    {
+      "address": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "label": "Handler H2",
+      "population": 9,
+      "blast_radius_handler_alone": 9,
+      "share_pct": 16.7,
+      "members": [
+        "C07",
+        "C16",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C40",
+        "C46",
+        "C53"
+      ]
+    },
+    {
+      "address": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "label": "Handler H3",
+      "population": 5,
+      "blast_radius_handler_alone": 5,
+      "share_pct": 9.3,
+      "members": [
+        "C02",
+        "C21",
+        "C22",
+        "C26",
+        "C28"
+      ]
+    },
+    {
+      "address": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "label": "Handler H4",
+      "population": 5,
+      "blast_radius_handler_alone": 5,
+      "share_pct": 9.3,
+      "members": [
+        "C03",
+        "C04",
+        "C14",
+        "C15",
+        "C32"
+      ]
+    },
+    {
+      "address": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "label": "Handler H5",
+      "population": 3,
+      "blast_radius_handler_alone": 3,
+      "share_pct": 5.6,
+      "members": [
+        "C01",
+        "C09",
+        "C20"
+      ]
+    },
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "label": "ZERO \u2014 no handler set",
+      "population": 1,
+      "blast_radius_handler_alone": 1,
+      "share_pct": 1.9,
+      "members": [
+        "C39"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "handler_label": "Handler H1",
+      "population": 28,
+      "blast_radius_both_fail": 28,
+      "members": [
+        "C05",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C17",
+        "C18",
+        "C19",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C29",
+        "C38",
+        "C41",
+        "C42",
+        "C44",
+        "C45",
+        "C47",
+        "C48",
+        "C49",
+        "C50",
+        "C51",
+        "C52",
+        "C54",
+        "C55"
+      ]
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "handler_label": "Handler H2",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "handler_label": "Handler H3",
+      "population": 4,
+      "blast_radius_both_fail": 4,
+      "members": [
+        "C21",
+        "C22",
+        "C26",
+        "C28"
+      ]
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "handler_label": "Handler H4",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "handler_label": "Handler H5",
+      "population": 1,
+      "blast_radius_both_fail": 1,
+      "members": [
+        "C09"
+      ]
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x0000000000000000000000000000000000000000",
+      "handler_label": "ZERO \u2014 no handler set",
+      "population": 1,
+      "blast_radius_both_fail": 1,
+      "members": [
+        "C39"
+      ]
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "handler_label": "Handler H1",
+      "population": 2,
+      "blast_radius_both_fail": 2,
+      "members": [
+        "C30",
+        "C43"
+      ]
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "handler_label": "Handler H2",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "handler_label": "Handler H3",
+      "population": 1,
+      "blast_radius_both_fail": 1,
+      "members": [
+        "C02"
+      ]
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "handler_label": "Handler H4",
+      "population": 5,
+      "blast_radius_both_fail": 5,
+      "members": [
+        "C03",
+        "C04",
+        "C14",
+        "C15",
+        "C32"
+      ]
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "handler_label": "Handler H5",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0x0000000000000000000000000000000000000000",
+      "handler_label": "ZERO \u2014 no handler set",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "handler_label": "Handler H1",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "handler_label": "Handler H2",
+      "population": 8,
+      "blast_radius_both_fail": 8,
+      "members": [
+        "C07",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C40",
+        "C46",
+        "C53"
+      ]
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "handler_label": "Handler H3",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "handler_label": "Handler H4",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "handler_label": "Handler H5",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x0000000000000000000000000000000000000000",
+      "handler_label": "ZERO \u2014 no handler set",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "handler_label": "Handler H1",
+      "population": 1,
+      "blast_radius_both_fail": 1,
+      "members": [
+        "C33"
+      ]
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "handler_label": "Handler H2",
+      "population": 1,
+      "blast_radius_both_fail": 1,
+      "members": [
+        "C16"
+      ]
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "handler_label": "Handler H3",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "handler_label": "Handler H4",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "handler_label": "Handler H5",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0x0000000000000000000000000000000000000000",
+      "handler_label": "ZERO \u2014 no handler set",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "handler_label": "Handler H1",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "handler_label": "Handler H2",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "handler_label": "Handler H3",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "handler_label": "Handler H4",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    },
+    {
+      "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "handler_label": "Handler H5",
+      "population": 2,
+      "blast_radius_both_fail": 2,
+      "members": [
+        "C01",
+        "C20"
+      ]
+    },
+    {
+      "mastercopy": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+      "mastercopy_label": "Safe v1.1.1 \u2014 Ethereum (mainnet) singleton (legacy; C01 label by singleton identity, per lane5)",
+      "handler": "0x0000000000000000000000000000000000000000",
+      "handler_label": "ZERO \u2014 no handler set",
+      "population": 0,
+      "blast_radius_both_fail": 0,
+      "members": []
+    }
+  ],
+  "occupied_cells": 11,
+  "possible_cells": 30,
+  "empty_cells": 19,
+  "largest_cell": {
+    "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+    "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+    "handler_label": "Handler H1",
+    "population": 28,
+    "share_pct": 51.9,
+    "members": [
+      "C05",
+      "C06",
+      "C08",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C17",
+      "C18",
+      "C19",
+      "C23",
+      "C24",
+      "C25",
+      "C27",
+      "C29",
+      "C38",
+      "C41",
+      "C42",
+      "C44",
+      "C45",
+      "C47",
+      "C48",
+      "C49",
+      "C50",
+      "C51",
+      "C52",
+      "C54",
+      "C55"
+    ]
+  },
+  "singleton_cells": [
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "handler_label": "Handler H1",
+      "population": 1,
+      "safe": "C33",
+      "safe_name": "Olympus Emergency Multisig (Base deployment, 2-of-7)"
+    },
+    {
+      "mastercopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "mastercopy_label": "Safe v1.4.1 \u2014 Base singleton",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "handler_label": "Handler H2",
+      "population": 1,
+      "safe": "C16",
+      "safe_name": "Lido Automation Owner (Base)"
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0x0000000000000000000000000000000000000000",
+      "handler_label": "ZERO \u2014 no handler set",
+      "population": 1,
+      "safe": "C39",
+      "safe_name": "karpatkey Endowment Manager Safe (2-of-6)"
+    },
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Ethereum (mainnet) singleton",
+      "handler": "0xd5d82b6addc9027b22dca772aa68d5d74cdbdf44",
+      "handler_label": "Handler H5",
+      "population": 1,
+      "safe": "C09",
+      "safe_name": "ENS Meta-Gov Main Multisig"
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "mastercopy_label": "Safe v1.3.0 \u2014 Base canonical singleton",
+      "handler": "0x2f55e8b20d0b9fefa187aa7d00b6cbe563605bf5",
+      "handler_label": "Handler H3",
+      "population": 1,
+      "safe": "C02",
+      "safe_name": "Aerodrome Public Goods Fund"
+    }
+  ],
+  "top3_cells": [
+    {
+      "mastercopy": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+      "handler": "0xf48f2b2d2a534e402487b3ee7c18c33aec0fe5e4",
+      "population": 28,
+      "members": [
+        "C05",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C17",
+        "C18",
+        "C19",
+        "C23",
+        "C24",
+        "C25",
+        "C27",
+        "C29",
+        "C38",
+        "C41",
+        "C42",
+        "C44",
+        "C45",
+        "C47",
+        "C48",
+        "C49",
+        "C50",
+        "C51",
+        "C52",
+        "C54",
+        "C55"
+      ]
+    },
+    {
+      "mastercopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+      "population": 8,
+      "members": [
+        "C07",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C40",
+        "C46",
+        "C53"
+      ]
+    },
+    {
+      "mastercopy": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+      "handler": "0x017062a1de2fe6b99be3d9d37841fed19f573804",
+      "population": 5,
+      "members": [
+        "C03",
+        "C04",
+        "C14",
+        "C15",
+        "C32"
+      ]
+    }
+  ],
+  "concentration": {
+    "top1_cell_share_pct": 51.9,
+    "top3_cells_population": 41,
+    "top3_cells_share_pct": 75.9,
+    "one_line": "Top-3 cells hold 41 of 54 Safes (75.9%); the single largest cell alone holds 28 (51.9%)."
+  },
+  "falsifier": {
+    "stated_in_advance": "If the largest cell holds < 8 Safes, the grid's concentration claim weakens.",
+    "largest_cell_population": 28,
+    "fired": false,
+    "verdict": "NOT FIRED \u2014 largest cell holds 28 Safes (>= 8); the strong concentration framing stands."
+  },
+  "qualifiers": [
+    "Handler identities are addresses only \u2014 no contract names asserted (per S-2).",
+    "Handler sharing tracks singleton family closely and reads as version-default contracts set at Safe creation (S-2 qualifier) \u2014 real edges, not independent organisational correlation.",
+    "Zero column: C39 has no handler set, so there is no shared handler contract to fail; its column 'blast radius' of 1 is the trivial single-Safe count, not a shared-component radius.",
+    "C01's v1.1.1 label is by singleton identity with C20 (lane5 note), not a direct VERSION() read on C01."
+  ]
+}

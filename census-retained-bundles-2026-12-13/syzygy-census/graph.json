@@ -1,0 +1,1630 @@
+{
+ "test": "SYZYGY CENSUS \u2014 relations of relations over the 54-Safe census universe",
+ "date": "2026-12-12",
+ "universe": {
+  "eligible_safes": 54,
+  "ids": [
+   "C01",
+   "C02",
+   "C03",
+   "C04",
+   "C05",
+   "C06",
+   "C07",
+   "C08",
+   "C09",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "C30",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C36",
+   "C37",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C42",
+   "C43",
+   "C44",
+   "C45",
+   "C46",
+   "C47",
+   "C48",
+   "C49",
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54",
+   "C55"
+  ],
+  "names": {
+   "C01": "Tokemak Treasury Safe",
+   "C02": "Aerodrome Public Goods Fund",
+   "C03": "Aerodrome Foundation and Incentives Multisig",
+   "C04": "Zora Gnosis Safe",
+   "C05": "SafeDAO & GnosisDAO Joint Treasury",
+   "C06": "GnosisDAO Safe",
+   "C07": "Lido Labs Foundation (BORG)",
+   "C08": "ENS Endowment Safe",
+   "C09": "ENS Meta-Gov Main Multisig",
+   "C10": "CoW DAO Solver Payouts",
+   "C11": "CoW DAO USDC Safe",
+   "C12": "Aave Governance Guardian",
+   "C13": "Uniswap Council primary (UAC.eth)",
+   "C14": "Olympus DAO (Base)",
+   "C15": "Aave Protocol Guardian (Base)",
+   "C16": "Lido Automation Owner (Base)",
+   "C17": "CoW DAO Main Safe",
+   "C18": "1inch Network DAO Treasury (primary, 7-of-12)",
+   "C19": "1inch DAO Operations Fund (3-of-4)",
+   "C20": "Balancer DAO Multisig (6-of-11)",
+   "C21": "Balancer Managed Treasury / Foundation Treasury Safe (5-of-7)",
+   "C22": "Synthetix Treasury Council (3-of-4)",
+   "C23": "dYdX Operations Trust (DOT) multisig",
+   "C24": "dYdX Operations Services Ltd. (DOS) multisig",
+   "C25": "Optimism L1 ProxyAdmin Owner (2-of-2 nested)",
+   "C26": "Olympus DAO Multisig (Mainnet, 4-of-8)",
+   "C27": "Olympus Emergency Multisig (Ethereum, 2-of-10)",
+   "C28": "Gitcoin CSDO multisig (4-of-6)",
+   "C29": "Gitcoin FDD Workstream Safe (4-of-7)",
+   "C30": "Balancer DAO Multisig (Base deployment)",
+   "C32": "Beefy Finance dev multisig (Base, 3-of-6)",
+   "C33": "Olympus Emergency Multisig (Base deployment, 2-of-7)",
+   "C34": "Steakhouse Financial \u2014 Morpho vault owner Safe (5-of-9)",
+   "C35": "Steakhouse Financial \u2014 Morpho vault curator Safe (3-of-8)",
+   "C36": "Sentora \u2014 Morpho vault owner Safe (1-of-1)",
+   "C37": "Sentora \u2014 Morpho vault curator Safe (1-of-1)",
+   "C38": "Gauntlet \u2014 Morpho vault owner Safe (4-of-7)",
+   "C39": "karpatkey Endowment Manager Safe (2-of-6)",
+   "C40": "Optimism Foundation Upgrade Safe (5-of-7)",
+   "C41": "Optimism Security Council Safe (10-of-13)",
+   "C42": "Curve Emergency DAO (original Ethereum deployment, 5-of-9)",
+   "C43": "Curve Emergency DAO multisig (all-chains deployment, Ethereum instance, 5-of-9)",
+   "C44": "Yearn Multisig \u2014 yChad (6-of-9)",
+   "C45": "Convex Finance Multisig (3-of-5)",
+   "C46": "EigenLayer Protocol Council Multisig (3-of-5)",
+   "C47": "EigenLayer Operations Multisig (3-of-6)",
+   "C48": "EigenLayer Community Multisig (9-of-13)",
+   "C49": "EigenLayer Pauser Multisig (1-of-N)",
+   "C50": "Hop Community Multisig (Ethereum L1, 3-of-5)",
+   "C51": "Uniswap Accountability Committee \u2014 Incentives Wallet (3-of-5)",
+   "C52": "Arbitrum Security Council (L1 emergency, 9-of-12)",
+   "C53": "Rocket Pool Security Council Safe (2-of-3)",
+   "C54": "Rocket Pool Incentive Management Committee Multisig (4-of-7)",
+   "C55": "Morpho DAO Governance Safe \u2014 morpho.eth (6-of-10)"
+  },
+  "chains": {
+   "C01": 1,
+   "C02": 8453,
+   "C03": 8453,
+   "C04": 8453,
+   "C05": 1,
+   "C06": 1,
+   "C07": 1,
+   "C08": 1,
+   "C09": 1,
+   "C10": 1,
+   "C11": 1,
+   "C12": 1,
+   "C13": 1,
+   "C14": 8453,
+   "C15": 8453,
+   "C16": 8453,
+   "C17": 1,
+   "C18": 1,
+   "C19": 1,
+   "C20": 1,
+   "C21": 1,
+   "C22": 1,
+   "C23": 1,
+   "C24": 1,
+   "C25": 1,
+   "C26": 1,
+   "C27": 1,
+   "C28": 1,
+   "C29": 1,
+   "C30": 8453,
+   "C32": 8453,
+   "C33": 8453,
+   "C34": 1,
+   "C35": 1,
+   "C36": 1,
+   "C37": 1,
+   "C38": 1,
+   "C39": 1,
+   "C40": 1,
+   "C41": 1,
+   "C42": 1,
+   "C43": 1,
+   "C44": 1,
+   "C45": 1,
+   "C46": 1,
+   "C47": 1,
+   "C48": 1,
+   "C49": 1,
+   "C50": 1,
+   "C51": 1,
+   "C52": 1,
+   "C53": 1,
+   "C54": 1,
+   "C55": 1
+  },
+  "census_verdicts": {
+   "C01": "EXPOSURE",
+   "C02": "EXPOSURE",
+   "C03": "EXPOSURE",
+   "C04": "EXPOSURE",
+   "C05": "EXPOSURE",
+   "C06": "EXPOSURE",
+   "C07": "EXPOSURE",
+   "C08": "EXPOSURE",
+   "C09": "EXPOSURE",
+   "C10": "EXPOSURE",
+   "C11": "EXPOSURE",
+   "C12": "EXPOSURE",
+   "C13": "EXPOSURE",
+   "C14": "EXPOSURE",
+   "C15": "EXPOSURE",
+   "C16": "EXPOSURE",
+   "C17": "EXPOSURE",
+   "C18": "EXPOSURE",
+   "C19": "EXPOSURE",
+   "C20": "EXPOSURE",
+   "C21": "EXPOSURE",
+   "C22": "EXPOSURE",
+   "C23": "EXPOSURE",
+   "C24": "EXPOSURE",
+   "C25": "EXPOSURE",
+   "C26": "EXPOSURE",
+   "C27": "EXPOSURE",
+   "C28": "EXPOSURE",
+   "C29": "EXPOSURE",
+   "C30": "EXPOSURE",
+   "C32": "EXPOSURE",
+   "C33": "EXPOSURE",
+   "C34": "EXPOSURE",
+   "C35": "EXPOSURE",
+   "C36": "EXPOSURE",
+   "C37": "EXPOSURE",
+   "C38": "EXPOSURE",
+   "C39": "EXPOSURE",
+   "C40": "EXPOSURE",
+   "C41": "PASS_GUARD_ONLY",
+   "C42": "EXPOSURE",
+   "C43": "EXPOSURE",
+   "C44": "PASS_GUARD_ONLY",
+   "C45": "EXPOSURE",
+   "C46": "EXPOSURE",
+   "C47": "EXPOSURE",
+   "C48": "EXPOSURE",
+   "C49": "EXPOSURE",
+   "C50": "EXPOSURE",
+   "C51": "EXPOSURE",
+   "C52": "EXPOSURE",
+   "C53": "EXPOSURE",
+   "C54": "EXPOSURE",
+   "C55": "EXPOSURE"
+  },
+  "module_walked": [
+   "C02",
+   "C03",
+   "C04",
+   "C05",
+   "C06",
+   "C07",
+   "C08",
+   "C09",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "C30",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C36",
+   "C37",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C42",
+   "C43",
+   "C44",
+   "C45",
+   "C46",
+   "C47",
+   "C48",
+   "C49",
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54",
+   "C55"
+  ],
+  "module_not_checked": [
+   "C01"
+  ],
+  "excluded": "C31 Balancer Base Maxi \u2014 CERT_NON_SAFE in census root, outside the 54"
+ },
+ "evidence_grades": {
+  "owners": "RETAINED \u2014 Wave 2 EXP-2 signer sets (54/54 FULL, 352 owner slots, 307 unique)",
+  "modules": "RETAINED \u2014 Wave 4 Lane I (29 walked) + Proving Plane C5b resume (24 walked) = 53/54; C01 NOT_CHECKED (method gap)",
+  "guards_mastercopies": "RETAINED \u2014 census pack (thesis-leverage-2026-12-12/census) + Lane I fresh fields",
+  "module_codehashes": "FRESH READ \u2014 15 eth_getCode calls via dRPC (eth.drpc.org / base.drpc.org), 2026-12-12, no 429; codehash = keccak256(runtime code)",
+  "fallback_handlers": "STILL NOT RETAINED. A dedicated fallback pass was attempted 2026-12-12 (addendum): the stop rule fired on the FIRST call (eth_blockNumber pin, chain 1, dRPC) before any storage read; 0/54 read, all 54 marked NOT_CHECKED for this pass. The raw HTTP status was not captured by the pass script, so the stop's exact cause is UNVERIFIED (genuine 429 vs a non-429 response the detector classed as rate-limit). R4 fallback half remains UNCOMPUTABLE, not zero. Raw record: fallback_pass_raw.json; script: fallback_pass.py."
+ },
+ "relations": {
+  "R1_owner": {
+   "edges": 17,
+   "n_nontrivial_components": 7,
+   "components_nontrivial": [
+    [
+     "C14",
+     "C26",
+     "C27",
+     "C33"
+    ],
+    [
+     "C07",
+     "C13",
+     "C51"
+    ],
+    [
+     "C12",
+     "C15",
+     "C19"
+    ],
+    [
+     "C42",
+     "C43",
+     "C45"
+    ],
+    [
+     "C02",
+     "C03"
+    ],
+    [
+     "C20",
+     "C30"
+    ],
+    [
+     "C23",
+     "C24"
+    ]
+   ],
+   "largest": [
+    "C14",
+    "C26",
+    "C27",
+    "C33"
+   ]
+  },
+  "R2_module_addr": {
+   "edges": 1,
+   "n_nontrivial_components": 1,
+   "components_nontrivial": [
+    [
+     "C08",
+     "C44"
+    ]
+   ],
+   "largest": [
+    "C08",
+    "C44"
+   ]
+  },
+  "R3_module_codehash": {
+   "edges": 2,
+   "n_nontrivial_components": 2,
+   "components_nontrivial": [
+    [
+     "C05",
+     "C10"
+    ],
+    [
+     "C08",
+     "C44"
+    ]
+   ],
+   "largest": [
+    "C05",
+    "C10"
+   ]
+  },
+  "R4_guard": {
+   "edges": 0,
+   "n_nontrivial_components": 0,
+   "components_nontrivial": [],
+   "largest": [
+    "C01"
+   ]
+  },
+  "R5_mastercopy": {
+   "edges": 619,
+   "n_nontrivial_components": 5,
+   "components_nontrivial": [
+    [
+     "C05",
+     "C06",
+     "C08",
+     "C09",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C17",
+     "C18",
+     "C19",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C26",
+     "C27",
+     "C28",
+     "C29",
+     "C38",
+     "C39",
+     "C41",
+     "C42",
+     "C44",
+     "C45",
+     "C47",
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52",
+     "C54",
+     "C55"
+    ],
+    [
+     "C02",
+     "C03",
+     "C04",
+     "C14",
+     "C15",
+     "C30",
+     "C32",
+     "C43"
+    ],
+    [
+     "C07",
+     "C34",
+     "C35",
+     "C36",
+     "C37",
+     "C40",
+     "C46",
+     "C53"
+    ],
+    [
+     "C01",
+     "C20"
+    ],
+    [
+     "C16",
+     "C33"
+    ]
+   ],
+   "largest": [
+    "C05",
+    "C06",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C17",
+    "C18",
+    "C19",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C38",
+    "C39",
+    "C41",
+    "C42",
+    "C44",
+    "C45",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52",
+    "C54",
+    "C55"
+   ]
+  },
+  "R5_version": {
+   "edges": 906,
+   "n_nontrivial_components": 2,
+   "components_nontrivial": [
+    [
+     "C02",
+     "C03",
+     "C04",
+     "C05",
+     "C06",
+     "C08",
+     "C09",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C17",
+     "C18",
+     "C19",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C26",
+     "C27",
+     "C28",
+     "C29",
+     "C30",
+     "C32",
+     "C38",
+     "C39",
+     "C41",
+     "C42",
+     "C43",
+     "C44",
+     "C45",
+     "C47",
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52",
+     "C54",
+     "C55"
+    ],
+    [
+     "C07",
+     "C16",
+     "C33",
+     "C34",
+     "C35",
+     "C36",
+     "C37",
+     "C40",
+     "C46",
+     "C53"
+    ]
+   ],
+   "largest": [
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C17",
+    "C18",
+    "C19",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C32",
+    "C38",
+    "C39",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52",
+    "C54",
+    "C55"
+   ]
+  },
+  "UNION_all": {
+   "edges": 913,
+   "n_nontrivial_components": 1,
+   "components_nontrivial": [
+    [
+     "C01",
+     "C02",
+     "C03",
+     "C04",
+     "C05",
+     "C06",
+     "C07",
+     "C08",
+     "C09",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C26",
+     "C27",
+     "C28",
+     "C29",
+     "C30",
+     "C32",
+     "C33",
+     "C34",
+     "C35",
+     "C36",
+     "C37",
+     "C38",
+     "C39",
+     "C40",
+     "C41",
+     "C42",
+     "C43",
+     "C44",
+     "C45",
+     "C46",
+     "C47",
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52",
+     "C53",
+     "C54",
+     "C55"
+    ]
+   ],
+   "largest": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52",
+    "C53",
+    "C54",
+    "C55"
+   ]
+  },
+  "UNION_strong_R1R2R3R4": {
+   "edges": 19,
+   "n_nontrivial_components": 9,
+   "components_nontrivial": [
+    [
+     "C14",
+     "C26",
+     "C27",
+     "C33"
+    ],
+    [
+     "C07",
+     "C13",
+     "C51"
+    ],
+    [
+     "C12",
+     "C15",
+     "C19"
+    ],
+    [
+     "C42",
+     "C43",
+     "C45"
+    ],
+    [
+     "C02",
+     "C03"
+    ],
+    [
+     "C05",
+     "C10"
+    ],
+    [
+     "C08",
+     "C44"
+    ],
+    [
+     "C20",
+     "C30"
+    ],
+    [
+     "C23",
+     "C24"
+    ]
+   ],
+   "largest": [
+    "C14",
+    "C26",
+    "C27",
+    "C33"
+   ]
+  },
+  "R4_fallback_handler": {
+   "status": "UNCOMPUTABLE",
+   "coverage": "0/54 read in the 2026-12-12 pass (stop on first call); remainder NOT_CHECKED",
+   "edges": null,
+   "shared_handlers": null,
+   "note": "Headline impact: NONE this pass \u2014 unchanged because no data arrived, not because the fallback layer was proven empty or unshared."
+  }
+ },
+ "singularity_scores": {
+  "owner": [
+   {
+    "score": 4,
+    "node": "0x680ff9bd827abe38212fc7d447fb8545eea47ff3",
+    "safes": [
+     "C14",
+     "C26",
+     "C27",
+     "C33"
+    ]
+   },
+   {
+    "score": 3,
+    "node": "0xcb4524b63f2c532ff52fcbbbcd3c137d32c1d966",
+    "safes": [
+     "C26",
+     "C27",
+     "C33"
+    ]
+   },
+   {
+    "score": 3,
+    "node": "0xbd0a74e51729a4d0b92742e67183c4cbc97bca92",
+    "safes": [
+     "C42",
+     "C43",
+     "C45"
+    ]
+   },
+   {
+    "score": 3,
+    "node": "0xb8dcad009e533066f12e408075e10e3a30f1f15a",
+    "safes": [
+     "C07",
+     "C13",
+     "C51"
+    ]
+   },
+   {
+    "score": 3,
+    "node": "0xaac0aa431c237c2c0b5f041c8e59b3f1a43ac78f",
+    "safes": [
+     "C42",
+     "C43",
+     "C45"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xf0be8f756389c2d22dd644cc9a3c979f568f3454",
+    "safes": [
+     "C14",
+     "C26"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xf01cc7154e255d20489e091a5aea10bc136696a8",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xe063605ac63edfb2426f0cb83958b8989a57df6b",
+    "safes": [
+     "C13",
+     "C51"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xda9bea3719cf644a92729001d36ebccd594eafa7",
+    "safes": [
+     "C27",
+     "C33"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xd8eb6d9b93b6cbb39abf62b719bbcccd2b16f56b",
+    "safes": [
+     "C14",
+     "C26"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xd4af2e86a27f8f77b0556e081f97b215c9ca8f2e",
+    "safes": [
+     "C15",
+     "C19"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xc6f3aac21d8282f166938a8b30a9ec62de30accc",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xbbfb3a7787121ccd5a1c0e06afa942d50cf56daa",
+    "safes": [
+     "C23",
+     "C24"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xb7eb90494b0312407afb40f2b5f203a038e9d1e8",
+    "safes": [
+     "C14",
+     "C26"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xb291232f480f41c75802c4a60f1d2ac03404afef",
+    "safes": [
+     "C12",
+     "C15"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xaf17517acd484429fc0da2312fd1f42039592cd0",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xac1aa53108712d7f38093a67d380ad54b562a650",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xa81636aace97783aac45764b873793be081da592",
+    "safes": [
+     "C27",
+     "C33"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xa39a62304d8d43b35114ad7bd1258b0e50e139b3",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0xa0736f14e558044dc17fdc6edb936b78ca07349e",
+    "safes": [
+     "C27",
+     "C33"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x9f7dfab2222a473284205cddf08a677726d786a0",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x9be6ff2a1d5139eda96339e2644dc1f05d803600",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x87d47a0c57e287a19ba1040101b2e9877edea64a",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x7a1057e6e9093da9c1d4c1d049609b6889fc4c67",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x6578183a203b41c419b93df9121b5e3b26561ac5",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x6216e2067457db699bef940b4e1ec6316b68da20",
+    "safes": [
+     "C27",
+     "C33"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4",
+    "safes": [
+     "C02",
+     "C03"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x4046b37ffc36b0c723d7fc64e0c763b698d81934",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x3d0e30031b547737ffcf13c127350159a6c4ce17",
+    "safes": [
+     "C13",
+     "C51"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x2b47c57a4c9fc1649b43500f4c0cda6cf29be278",
+    "safes": [
+     "C42",
+     "C43"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x285b7eea81a5b66b62e7276a24c1e0f83f7409c1",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x26c4b264f87622f3ef09fe5ad0e0ea081bcfdc0b",
+    "safes": [
+     "C13",
+     "C51"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x235f00a6e9416b114780f0b97afcb40f623f65b4",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x131bd1a2827cceb2945b2e3b91ee1bf736ccbf80",
+    "safes": [
+     "C26",
+     "C27"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x11761c7b08287d9489cd84c04df6852f5c07107b",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x10cd96549c0d7c43d4c017d32843ceca41cc1b4a",
+    "safes": [
+     "C13",
+     "C51"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x0951ff0835302929d6c0162b3d2495a85e38ec3a",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x02e4de712d99f4b1b1e12aa3675d8b0a582caa5d",
+    "safes": [
+     "C20",
+     "C30"
+    ]
+   }
+  ],
+  "module_addr": [
+   {
+    "score": 2,
+    "node": "0xcfbfac74c26f8647cbdb8c5caf80bb5b32e43134",
+    "safes": [
+     "C08",
+     "C44"
+    ]
+   }
+  ],
+  "module_codehash": [
+   {
+    "score": 2,
+    "node": "0xb89c1b3bdf2cf8827818646bce9a8f6e372885f8c55e5c07acbd307cb133b000",
+    "safes": [
+     "C05",
+     "C10"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x8b61c9d1efc9e1fa072a98a8be3d144b284a28590d7d30558ce48ac0ad014f06",
+    "safes": [
+     "C08",
+     "C44"
+    ]
+   }
+  ],
+  "guard": [],
+  "mastercopy": [
+   {
+    "score": 34,
+    "node": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "safes": [
+     "C05",
+     "C06",
+     "C08",
+     "C09",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C17",
+     "C18",
+     "C19",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C26",
+     "C27",
+     "C28",
+     "C29",
+     "C38",
+     "C39",
+     "C41",
+     "C42",
+     "C44",
+     "C45",
+     "C47",
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52",
+     "C54",
+     "C55"
+    ]
+   },
+   {
+    "score": 8,
+    "node": "0xfb1bffc9d739b8d520daf37df666da4c687191ea",
+    "safes": [
+     "C02",
+     "C03",
+     "C04",
+     "C14",
+     "C15",
+     "C30",
+     "C32",
+     "C43"
+    ]
+   },
+   {
+    "score": 8,
+    "node": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "safes": [
+     "C07",
+     "C34",
+     "C35",
+     "C36",
+     "C37",
+     "C40",
+     "C46",
+     "C53"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x34cfac646f301356faa8b21e94227e3583fe3f5f",
+    "safes": [
+     "C01",
+     "C20"
+    ]
+   },
+   {
+    "score": 2,
+    "node": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "safes": [
+     "C16",
+     "C33"
+    ]
+   }
+  ],
+  "version": [
+   {
+    "score": 42,
+    "node": "1.3.0",
+    "safes": [
+     "C02",
+     "C03",
+     "C04",
+     "C05",
+     "C06",
+     "C08",
+     "C09",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C17",
+     "C18",
+     "C19",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C26",
+     "C27",
+     "C28",
+     "C29",
+     "C30",
+     "C32",
+     "C38",
+     "C39",
+     "C41",
+     "C42",
+     "C43",
+     "C44",
+     "C45",
+     "C47",
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52",
+     "C54",
+     "C55"
+    ]
+   },
+   {
+    "score": 10,
+    "node": "1.4.1",
+    "safes": [
+     "C07",
+     "C16",
+     "C33",
+     "C34",
+     "C35",
+     "C36",
+     "C37",
+     "C40",
+     "C46",
+     "C53"
+    ]
+   }
+  ]
+ },
+ "shared_owners": {
+  "0x509bbaf1edb834bc039e1b18dd338ae3b84e28e4": [
+   "C02",
+   "C03"
+  ],
+  "0xb8dcad009e533066f12e408075e10e3a30f1f15a": [
+   "C07",
+   "C13",
+   "C51"
+  ],
+  "0xb291232f480f41c75802c4a60f1d2ac03404afef": [
+   "C12",
+   "C15"
+  ],
+  "0x10cd96549c0d7c43d4c017d32843ceca41cc1b4a": [
+   "C13",
+   "C51"
+  ],
+  "0x26c4b264f87622f3ef09fe5ad0e0ea081bcfdc0b": [
+   "C13",
+   "C51"
+  ],
+  "0x3d0e30031b547737ffcf13c127350159a6c4ce17": [
+   "C13",
+   "C51"
+  ],
+  "0xe063605ac63edfb2426f0cb83958b8989a57df6b": [
+   "C13",
+   "C51"
+  ],
+  "0x680ff9bd827abe38212fc7d447fb8545eea47ff3": [
+   "C14",
+   "C26",
+   "C27",
+   "C33"
+  ],
+  "0xb7eb90494b0312407afb40f2b5f203a038e9d1e8": [
+   "C14",
+   "C26"
+  ],
+  "0xd8eb6d9b93b6cbb39abf62b719bbcccd2b16f56b": [
+   "C14",
+   "C26"
+  ],
+  "0xf0be8f756389c2d22dd644cc9a3c979f568f3454": [
+   "C14",
+   "C26"
+  ],
+  "0xd4af2e86a27f8f77b0556e081f97b215c9ca8f2e": [
+   "C15",
+   "C19"
+  ],
+  "0x02e4de712d99f4b1b1e12aa3675d8b0a582caa5d": [
+   "C20",
+   "C30"
+  ],
+  "0x0951ff0835302929d6c0162b3d2495a85e38ec3a": [
+   "C20",
+   "C30"
+  ],
+  "0x11761c7b08287d9489cd84c04df6852f5c07107b": [
+   "C20",
+   "C30"
+  ],
+  "0x235f00a6e9416b114780f0b97afcb40f623f65b4": [
+   "C20",
+   "C30"
+  ],
+  "0x285b7eea81a5b66b62e7276a24c1e0f83f7409c1": [
+   "C20",
+   "C30"
+  ],
+  "0x6578183a203b41c419b93df9121b5e3b26561ac5": [
+   "C20",
+   "C30"
+  ],
+  "0x9be6ff2a1d5139eda96339e2644dc1f05d803600": [
+   "C20",
+   "C30"
+  ],
+  "0x9f7dfab2222a473284205cddf08a677726d786a0": [
+   "C20",
+   "C30"
+  ],
+  "0xa39a62304d8d43b35114ad7bd1258b0e50e139b3": [
+   "C20",
+   "C30"
+  ],
+  "0xac1aa53108712d7f38093a67d380ad54b562a650": [
+   "C20",
+   "C30"
+  ],
+  "0xf01cc7154e255d20489e091a5aea10bc136696a8": [
+   "C20",
+   "C30"
+  ],
+  "0xbbfb3a7787121ccd5a1c0e06afa942d50cf56daa": [
+   "C23",
+   "C24"
+  ],
+  "0x131bd1a2827cceb2945b2e3b91ee1bf736ccbf80": [
+   "C26",
+   "C27"
+  ],
+  "0xcb4524b63f2c532ff52fcbbbcd3c137d32c1d966": [
+   "C26",
+   "C27",
+   "C33"
+  ],
+  "0x6216e2067457db699bef940b4e1ec6316b68da20": [
+   "C27",
+   "C33"
+  ],
+  "0xa0736f14e558044dc17fdc6edb936b78ca07349e": [
+   "C27",
+   "C33"
+  ],
+  "0xa81636aace97783aac45764b873793be081da592": [
+   "C27",
+   "C33"
+  ],
+  "0xda9bea3719cf644a92729001d36ebccd594eafa7": [
+   "C27",
+   "C33"
+  ],
+  "0x2b47c57a4c9fc1649b43500f4c0cda6cf29be278": [
+   "C42",
+   "C43"
+  ],
+  "0x4046b37ffc36b0c723d7fc64e0c763b698d81934": [
+   "C42",
+   "C43"
+  ],
+  "0x7a1057e6e9093da9c1d4c1d049609b6889fc4c67": [
+   "C42",
+   "C43"
+  ],
+  "0x87d47a0c57e287a19ba1040101b2e9877edea64a": [
+   "C42",
+   "C43"
+  ],
+  "0xaac0aa431c237c2c0b5f041c8e59b3f1a43ac78f": [
+   "C42",
+   "C43",
+   "C45"
+  ],
+  "0xaf17517acd484429fc0da2312fd1f42039592cd0": [
+   "C42",
+   "C43"
+  ],
+  "0xbd0a74e51729a4d0b92742e67183c4cbc97bca92": [
+   "C42",
+   "C43",
+   "C45"
+  ],
+  "0xc6f3aac21d8282f166938a8b30a9ec62de30accc": [
+   "C42",
+   "C43"
+  ],
+  "0xdaa094a0ed166fedf8a0a4310f3f74a1e96f9195": [
+   "C42",
+   "C43"
+  ]
+ },
+ "shared_modules_by_address": {
+  "0xcfbfac74c26f8647cbdb8c5caf80bb5b32e43134": [
+   "C08",
+   "C44"
+  ]
+ },
+ "shared_modules_by_codehash": {
+  "0xb89c1b3bdf2cf8827818646bce9a8f6e372885f8c55e5c07acbd307cb133b000": [
+   "C05",
+   "C10"
+  ],
+  "0x8b61c9d1efc9e1fa072a98a8be3d144b284a28590d7d30558ce48ac0ad014f06": [
+   "C08",
+   "C44"
+  ]
+ },
+ "module_codehash_table": {
+  "0x0454092516c9a4d636d3cafa1e82161376c8a748": {
+   "chain": 1,
+   "size": 6368,
+   "codehash": "0x5a1d20b0c3511df05374483a77f3474e4ce05c3a738d4da2eca96fdd07f437a9"
+  },
+  "0x0d70332ceb7f3c94b061cda48327891e3449a9e1": {
+   "chain": 1,
+   "size": 45,
+   "codehash": "0x50eb6953add8e1917e7bd17e9b5eaa4477050659a94b49a7f7534b14e5f75559"
+  },
+  "0x13c61a25db73e7a94a244bd2205adba8b4a60f4a": {
+   "chain": 1,
+   "size": 45,
+   "codehash": "0x9d4059abf46db50e4b48d9b6404b1f200cb5a1efeb3725be2de630a2a9001944"
+  },
+  "0x3fffbadaf827559da092217e474760e2b2c3cedd": {
+   "chain": 1,
+   "size": 2593,
+   "codehash": "0x9bf9f69edb06af79f6871dcd5b3c205dd358be1783b5f05c1ca163ae09a78880"
+  },
+  "0x991c8581df1bb51672e958a7fdcbe74288a1acac": {
+   "chain": 1,
+   "size": 15811,
+   "codehash": "0x0f2e10c4fdd6d82fea6fd27dc66d48d3bc7e114517e909dba772562a37a6299e"
+  },
+  "0xa23bebfd3628d6dd7b0638c147db11d9b6fabd59": {
+   "chain": 1,
+   "size": 45,
+   "codehash": "0x248f9591f94c24c199ade3e73feb477cf02d387b2bea91f2f931a0deb094f163"
+  },
+  "0xa62d2a75eb39c12e908e9f6bf50f189641692f2e": {
+   "chain": 1,
+   "size": 45,
+   "codehash": "0xfb7ecd28bd831094b194b1f027d13dd1a845e8d1cfccd3dd9ebbb0147279953c"
+  },
+  "0xa8447329e52f64aed2bfc9e7a2506f7d369f483a": {
+   "chain": 1,
+   "size": 18007,
+   "codehash": "0x2c3af2a55abc0d6c7d7a4c7fe3e38665042651ffd137d7534574ec37115dba42"
+  },
+  "0xaa46724893dedd72658219405185fb0fc91e091c": {
+   "chain": 8453,
+   "size": 14908,
+   "codehash": "0x7aa63affdca06fe94576f00077ad61a02ccf203a5da31e1b4ed595df7b65cf3e"
+  },
+  "0xadc87ecf8ff4009982893f17704394a15bbc25c4": {
+   "chain": 1,
+   "size": 45,
+   "codehash": "0x4db8f5e036a585982f9800d77496afe31d2b7b0358b9737a67f6528a19552ef8"
+  },
+  "0xbe01dadf8c85277ab8db9ceaa1cb5a5f24426cc7": {
+   "chain": 1,
+   "size": 7620,
+   "codehash": "0x257eae51897e364f047a433b26687e183137007c95bfc67cbae5642941d1ad47"
+  },
+  "0xca771eda0c70aa7d053ab1b25004559b918fe662": {
+   "chain": 1,
+   "size": 171,
+   "codehash": "0xb89c1b3bdf2cf8827818646bce9a8f6e372885f8c55e5c07acbd307cb133b000"
+  },
+  "0xcf66266b744a1b7db0c6a741eff20f9670ad586d": {
+   "chain": 1,
+   "size": 171,
+   "codehash": "0xb89c1b3bdf2cf8827818646bce9a8f6e372885f8c55e5c07acbd307cb133b000"
+  },
+  "0xcfbfac74c26f8647cbdb8c5caf80bb5b32e43134": {
+   "chain": 1,
+   "size": 15003,
+   "codehash": "0x8b61c9d1efc9e1fa072a98a8be3d144b284a28590d7d30558ce48ac0ad014f06"
+  },
+  "0xd2d2946402c60d1c97195fa22ead21812e1ff25d": {
+   "chain": 1,
+   "size": 4107,
+   "codehash": "0x829c4e39419441b45480df7e0c9366f0559d9dfa63333ec48eb77b4fe62810bf"
+  }
+ },
+ "syzygy_pairs_two_or_more_families": {
+  "C43|C45": [
+   "owner",
+   "singleton"
+  ],
+  "C12|C15": [
+   "owner",
+   "singleton"
+  ],
+  "C15|C19": [
+   "owner",
+   "singleton"
+  ],
+  "C14|C26": [
+   "owner",
+   "singleton"
+  ],
+  "C26|C27": [
+   "owner",
+   "singleton"
+  ],
+  "C23|C24": [
+   "owner",
+   "singleton"
+  ],
+  "C42|C45": [
+   "owner",
+   "singleton"
+  ],
+  "C42|C43": [
+   "owner",
+   "singleton"
+  ],
+  "C14|C27": [
+   "owner",
+   "singleton"
+  ],
+  "C13|C51": [
+   "owner",
+   "singleton"
+  ],
+  "C02|C03": [
+   "owner",
+   "singleton"
+  ],
+  "C08|C44": [
+   "module",
+   "singleton"
+  ],
+  "C05|C10": [
+   "module",
+   "singleton"
+  ]
+ },
+ "syzygy_pairs_owner_AND_module": {},
+ "Q1_sudoImplant": {
+  "sudo_addr_in": [
+   "C44"
+  ],
+  "sudo_codehash": "0x257eae51897e364f047a433b26687e183137007c95bfc67cbae5642941d1ad47",
+  "sudo_codehash_in": [
+   "C44"
+  ]
+ },
+ "nested_safe_as_owner": [
+  {
+   "safe": "C11 CoW DAO USDC Safe",
+   "owner_is_safe": "C17 CoW DAO Main Safe"
+  },
+  {
+   "safe": "C25 Optimism L1 ProxyAdmin Owner (2-of-2 nested)",
+   "owner_is_safe": "C40 Optimism Foundation Upgrade Safe"
+  },
+  {
+   "safe": "C25 Optimism L1 ProxyAdmin Owner (2-of-2 nested)",
+   "owner_is_safe": "C41 Optimism Security Council Safe"
+  }
+ ],
+ "module_that_is_a_safe": {
+  "safe": "C10 CoW DAO Solver Payouts",
+  "module_address": "0xca771eda0c70aa7d053ab1b25004559b918fe662",
+  "module_is": "C17 CoW DAO Main Safe (a census Safe enabled as a module on C10)"
+ },
+ "fallback_pass_addendum_2026_12_12": {
+  "slot": "0x6c9a6c4a39284e37ed1cf53d337577d14212a4870fb976a4366c693b939918d5",
+  "provider": "dRPC only (eth.drpc.org / base.drpc.org); no provider switch made",
+  "stop": "Stop rule fired on the first call (pin, chain 1). 0 storage reads completed. Remainder NOT_CHECKED per the wall.",
+  "stop_cause": "UNVERIFIED \u2014 pass script did not log the raw HTTP status/body; detector treats a missing/short batch item as rate-limit, so a non-429 failure cannot be ruled out. Fail-closed: treated as a rate-limit stop; retry belongs to a fresh window with an instrumented script.",
+  "headline_moved": false,
+  "headline_current": {
+   "top_singleton_score": 34,
+   "v1.3.0_family": 42,
+   "distinct_mastercopies": 5
+  },
+  "raw_file": "fallback_pass_raw.json"
+ }
+}
